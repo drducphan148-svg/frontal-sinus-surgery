@@ -1,144 +1,163 @@
-/* ==========================================
-   Frontal Sinus Surgery - App JavaScript
-   ========================================== */
+/* ===== Frontal Sinus Surgery — Site JS ===== */
 
-// ===== Search Functionality =====
-let allChaptersData = [];
-
-async function loadSearchData() {
-  try {
-    const resp = await fetch('data/chapters.json');
-    allChaptersData = await resp.json();
-  } catch(e) {
-    console.warn('Search data not available', e);
-  }
-}
-
-function performSearch(query) {
-  if (!query.trim() || !allChaptersData.length) {
-    document.getElementById('searchResults').classList.remove('active');
-    return;
-  }
-
-  const q = query.toLowerCase();
-  const results = [];
-
-  for (const ch of allChaptersData) {
-    // Search in title
-    if (ch.title.toLowerCase().includes(q)) {
-      results.push({ num: ch.num, title: ch.title, text: ch.title, type: 'title' });
-      if (results.length >= 20) break;
-    }
-    // Search in content (first 500 chars of each chapter)
-    const contentText = ch.content.replace(/<[^>]+>/g, ' ').toLowerCase();
-    const idx = contentText.indexOf(q);
-    if (idx >= 0) {
-      const start = Math.max(0, idx - 80);
-      const end = Math.min(contentText.length, idx + 120);
-      let snippet = contentText.substring(start, end);
-      if (start > 0) snippet = '...' + snippet;
-      if (end < contentText.length) snippet += '...';
-      results.push({ num: ch.num, title: ch.title, text: snippet, type: 'content' });
-    }
-    if (results.length >= 20) break;
-  }
-
-  const container = document.getElementById('searchResults');
-  if (!results.length) {
-    container.innerHTML = '<div class="no-results">No results found for "' + query + '"</div>';
-    container.classList.add('active');
-    return;
-  }
-
-  container.innerHTML = results.map(r => {
-    const chapterUrl = 'chapter-' + r.num + '.html';
-    return '<a href="' + chapterUrl + '" class="result-item">' +
-      '<div class="result-chapter">Chapter ' + r.num + ': ' + escapeHtml(r.title.substring(0, 60)) + '</div>' +
-      '<div class="result-text">' + escapeHtml(r.text.substring(0, 150)) + '</div>' +
-      '</a>';
-  }).join('');
-  container.classList.add('active');
-}
-
-function escapeHtml(text) {
-  const div = document.createElement('div');
-  div.textContent = text;
-  return div.innerHTML;
-}
-
-// ===== Sidebar Toggle (Mobile) =====
-function toggleSidebar() {
-  document.getElementById('sidebar').classList.toggle('open');
-  document.getElementById('sidebarOverlay').classList.toggle('active');
-}
-
-function closeSidebar() {
-  document.getElementById('sidebar').classList.remove('open');
-  document.getElementById('sidebarOverlay').classList.remove('active');
-}
-
-// ===== Back to Top =====
-function initBackToTop() {
-  const btn = document.getElementById('backToTop');
-  if (!btn) return;
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 400) {
-      btn.classList.add('visible');
-    } else {
-      btn.classList.remove('visible');
-    }
-  });
-  btn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-}
-
-// ===== Reading Progress =====
-function initReadingProgress() {
-  const bar = document.getElementById('readingProgress');
-  if (!bar) return;
-  window.addEventListener('scroll', () => {
-    const scrollTop = window.scrollY;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-    bar.style.width = progress + '%';
-  });
-}
-
-// ===== Auto-highlight Current Chapter =====
-function highlightCurrentChapter() {
-  const path = window.location.pathname;
-  const match = path.match(/chapter-(\d+)/);
-  if (match) {
-    const num = match[1];
-    document.querySelectorAll('.sidebar-nav a').forEach(a => {
-      a.classList.toggle('active', a.getAttribute('data-ch') === num);
-    });
-  }
-}
-
-// ===== Initialize =====
+// --- TOC toggle ---
 document.addEventListener('DOMContentLoaded', function() {
-  loadSearchData();
-  initBackToTop();
-  initReadingProgress();
-  highlightCurrentChapter();
+  var tocHeader = document.querySelector('.toc-header');
+  var tocBody = document.querySelector('.toc-body');
+  var tocToggle = document.querySelector('.toc-toggle');
 
-  // Search input handler
-  const searchInput = document.getElementById('searchInput');
-  if (searchInput) {
-    let searchTimer;
-    searchInput.addEventListener('input', function() {
-      clearTimeout(searchTimer);
-      searchTimer = setTimeout(() => performSearch(this.value), 300);
-    });
-    document.addEventListener('click', function(e) {
-      if (!e.target.closest('.search-box') && !e.target.closest('.search-results')) {
-        document.getElementById('searchResults').classList.remove('active');
+  if (tocHeader && tocBody) {
+    // Start collapsed on mobile
+    var isMobile = window.innerWidth < 700;
+    if (isMobile) {
+      tocBody.classList.add('closed');
+      if (tocToggle) tocToggle.className = 'toc-toggle closed';
+    }
+
+    tocHeader.addEventListener('click', function() {
+      var isOpen = !tocBody.classList.contains('closed');
+      tocBody.classList.toggle('closed');
+      if (tocToggle) {
+        tocToggle.className = isOpen ? 'toc-toggle closed' : 'toc-toggle open';
       }
     });
   }
 
-  // Sidebar overlay click
-  document.getElementById('sidebarOverlay')?.addEventListener('click', closeSidebar);
+  // --- Back to top ---
+  var backTop = document.getElementById('backTop');
+  if (backTop) {
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 400) {
+        backTop.classList.add('visible');
+      } else {
+        backTop.classList.remove('visible');
+      }
+    });
+    backTop.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+});
+
+// ===== SEARCH =====
+// Load chapters data
+var chaptersData = [];
+
+function loadSearchData() {
+  if (chaptersData.length > 0) return Promise.resolve(chaptersData);
+  return fetch('data/chapters.json')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      chaptersData = data;
+      return data;
+    })
+    .catch(function() {
+      // Fallback: inline minimal data
+      chaptersData = [];
+    });
+}
+
+function openSearch() {
+  loadSearchData().then(function() {
+    document.getElementById('searchOverlay').classList.add('active');
+    document.getElementById('searchPanel').classList.add('active');
+    var input = document.getElementById('searchInputMain');
+    input.value = '';
+    input.focus();
+    document.getElementById('searchResultsPanel').innerHTML =
+      '<div class="search-empty">Start typing to search across all chapters...</div>';
+  });
+}
+
+function closeSearch() {
+  document.getElementById('searchOverlay').classList.remove('active');
+  document.getElementById('searchPanel').classList.remove('active');
+}
+
+function performSearch() {
+  var query = document.getElementById('searchInputMain').value.trim().toLowerCase();
+  var resultsPanel = document.getElementById('searchResultsPanel');
+
+  if (!query || query.length < 2) {
+    resultsPanel.innerHTML = '<div class="search-empty">Type at least 2 characters to search...</div>';
+    return;
+  }
+
+  var results = [];
+  chaptersData.forEach(function(ch) {
+    // Search in content for the query
+    var content = (ch.content || '');
+    var idx = content.toLowerCase().indexOf(query);
+    if (idx === -1) return;
+
+    // Get surrounding context
+    var start = Math.max(0, idx - 60);
+    var end = Math.min(content.length, idx + query.length + 120);
+    var context = (start > 0 ? '...' : '') +
+      content.substring(start, end).replace(/<[^>]+>/g, '') +
+      (end < content.length ? '...' : '');
+
+    // Check how many matches
+    var count = (content.toLowerCase().match(new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g')) || []).length;
+
+    results.push({
+      num: ch.num,
+      title: ch.title,
+      context: context,
+      count: count
+    });
+  });
+
+  if (results.length === 0) {
+    resultsPanel.innerHTML = '<div class="search-empty">No results found for "' + query + '"</div>';
+    return;
+  }
+
+  // Limit to top 20 results
+  results = results.slice(0, 20);
+
+  var html = results.map(function(r) {
+    return '<a href="chapter-' + r.num + '.html" class="search-result-item" onclick="closeSearch()">' +
+      '<div class="sr-title">Ch ' + r.num + ': ' + escapeHtml(r.title.substring(0, 80)) +
+      ' <span style="color:var(--text-muted);font-size:11px;">(' + r.count + ' matches)</span></div>' +
+      '<div class="sr-context">' + escapeHtml(r.context.substring(0, 200)) + '</div>' +
+      '</a>';
+  }).join('');
+
+  resultsPanel.innerHTML = html;
+}
+
+function escapeHtml(text) {
+  var div = document.createElement('div');
+  div.appendChild(document.createTextNode(text));
+  return div.innerHTML;
+}
+
+// Keyboard shortcuts
+document.addEventListener('keydown', function(e) {
+  // Ctrl+K or Cmd+K to open search
+  if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+    e.preventDefault();
+    openSearch();
+  }
+  // Escape to close search
+  if (e.key === 'Escape') {
+    var panel = document.getElementById('searchPanel');
+    if (panel && panel.classList.contains('active')) {
+      closeSearch();
+    }
+  }
+});
+
+// Search input real-time
+document.addEventListener('DOMContentLoaded', function() {
+  var input = document.getElementById('searchInputMain');
+  if (input) {
+    input.addEventListener('input', performSearch);
+  }
+  // Overlay click to close
+  var overlay = document.getElementById('searchOverlay');
+  if (overlay) {
+    overlay.addEventListener('click', closeSearch);
+  }
 });

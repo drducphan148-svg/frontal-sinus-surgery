@@ -2,85 +2,59 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chapter 15: Management of Frontal Sinus Trauma Mohamad Raafat Chaaban and Bradford A. Woodworth Introduction The frontal sinus is the last sinus to develop, becomes radiologically detectable at the age of 8, and reaches adult size by 15 - Frontal Sinus Surgery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chapter 15: Management of Frontal Sinus Trauma - Frontal Sinus Surgery</title>
+  <meta name="description" content="Chapter 15: Management of Frontal Sinus Trauma - Complete text from Frontal Sinus Surgery: A Systematic Approach">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
 </head>
 <body>
+<div class="top-bar">ENT Learning Resource &bull; Frontal Sinus Surgery: A Systematic Approach</div>
+
 <header class="site-header">
-  <button class="menu-toggle" onclick="toggleSidebar()" aria-label="Menu">&#9776;</button>
-  <a href="index.html" class="logo">
-    <div class="logo-icon">FS</div>
-    <span>Frontal Sinus Surgery</span>
-  </a>
-  <div class="header-right">
-    <input type="text" id="searchInput" class="search-box" placeholder="Search chapters..." />
-    <div id="searchResults" class="search-results"></div>
+  <div class="header-inner">
+    <a href="index.html" class="site-title">Frontal <span>Sinus</span> Surgery</a>
+    <nav class="header-nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#chapters">All Chapters</a>
+    </nav>
+    <div class="header-search">
+      <input type="text" placeholder="Search..." id="searchBtnTrigger" readonly onclick="openSearch()" />
+      <button onclick="openSearch()" aria-label="Search">&#128269;</button>
+    </div>
   </div>
 </header>
-<nav id="sidebar" class="sidebar">
-  <div class="sidebar-title">Table of Contents</div>
-  <div class="sidebar-nav">
-    <a href="index.html" class="nav-item">
-      <span class="ch-number">&#9776;</span>
-      <span class="ch-title-text">Home / Overview</span>
-    </a>
-    <a href="chapter-1.html" class="nav-item" data-ch="1"><span class="ch-number">1</span><span class="ch-title-text">Evolution &amp; Challenges</span></a>
-<a href="chapter-2.html" class="nav-item" data-ch="2"><span class="ch-number">2</span><span class="ch-title-text">Anatomy of the Frontal Sinus</span></a>
-<a href="chapter-3.html" class="nav-item" data-ch="3"><span class="ch-number">3</span><span class="ch-title-text">Radiologic Review</span></a>
-<a href="chapter-4.html" class="nav-item" data-ch="4"><span class="ch-number">4</span><span class="ch-title-text">Classification of Frontal Cells</span></a>
-<a href="chapter-5.html" class="nav-item" data-ch="5"><span class="ch-number">5</span><span class="ch-title-text">Instrumentation &amp; Technology</span></a>
-<a href="chapter-6.html" class="nav-item" data-ch="6"><span class="ch-number">6</span><span class="ch-title-text">Endoscopic Techniques</span></a>
-<a href="chapter-7.html" class="nav-item" data-ch="7"><span class="ch-number">7</span><span class="ch-title-text">Modified Lothrop Approach</span></a>
-<a href="chapter-8.html" class="nav-item" data-ch="8"><span class="ch-number">8</span><span class="ch-title-text">Frontal Trephination</span></a>
-<a href="chapter-9.html" class="nav-item" data-ch="9"><span class="ch-number">9</span><span class="ch-title-text">External Techniques</span></a>
-<a href="chapter-10.html" class="nav-item" data-ch="10"><span class="ch-number">10</span><span class="ch-title-text">Balloon-Assisted Surgery</span></a>
-<a href="chapter-11.html" class="nav-item" data-ch="11"><span class="ch-number">11</span><span class="ch-title-text">Stenosing Frontal Recess</span></a>
-<a href="chapter-12.html" class="nav-item" data-ch="12"><span class="ch-number">12</span><span class="ch-title-text">Causes of Failure</span></a>
-<a href="chapter-13.html" class="nav-item" data-ch="13"><span class="ch-number">13</span><span class="ch-title-text">Frontal Sinus Mucoceles</span></a>
-<a href="chapter-14.html" class="nav-item" data-ch="14"><span class="ch-number">14</span><span class="ch-title-text">CSF Leaks</span></a>
-<a href="chapter-15.html" class="nav-item active" data-ch="15"><span class="ch-number">15</span><span class="ch-title-text">Frontal Sinus Trauma</span></a>
-<a href="chapter-16.html" class="nav-item" data-ch="16"><span class="ch-number">16</span><span class="ch-title-text">Fibro-osseous Lesions</span></a>
-<a href="chapter-17.html" class="nav-item" data-ch="17"><span class="ch-number">17</span><span class="ch-title-text">Inverted Papilloma</span></a>
-<a href="chapter-18.html" class="nav-item" data-ch="18"><span class="ch-number">18</span><span class="ch-title-text">Frontal Sinus Malignancy</span></a>
-<a href="chapter-19.html" class="nav-item" data-ch="19"><span class="ch-number">19</span><span class="ch-title-text">Systemic Inflammatory Disease</span></a>
-<a href="chapter-20.html" class="nav-item" data-ch="20"><span class="ch-number">20</span><span class="ch-title-text">Postoperative Care</span></a>
-<a href="chapter-21.html" class="nav-item" data-ch="21"><span class="ch-number">21</span><span class="ch-title-text">Frontal Sinus Stenting</span></a>
-<a href="chapter-22.html" class="nav-item" data-ch="22"><span class="ch-number">22</span><span class="ch-title-text">Complications of Sinusitis</span></a>
-<a href="chapter-23.html" class="nav-item" data-ch="23"><span class="ch-number">23</span><span class="ch-title-text">Complications of Surgery</span></a>
-<a href="chapter-24.html" class="nav-item" data-ch="24"><span class="ch-number">24</span><span class="ch-title-text">Frontal Headaches</span></a>
-<a href="chapter-25.html" class="nav-item" data-ch="25"><span class="ch-number">25</span><span class="ch-title-text">Outcomes &amp; Quality of Life</span></a>
-<a href="chapter-26.html" class="nav-item" data-ch="26"><span class="ch-number">26</span><span class="ch-title-text">Pediatric Frontal Surgery</span></a>
-<a href="chapter-27.html" class="nav-item" data-ch="27"><span class="ch-number">27</span><span class="ch-title-text">Congenital &amp; Pediatric Pathology</span></a>
-<a href="chapter-28.html" class="nav-item" data-ch="28"><span class="ch-number">28</span><span class="ch-title-text">Medical Management</span></a>
-<a href="chapter-29.html" class="nav-item" data-ch="29"><span class="ch-number">29</span><span class="ch-title-text">Barotrauma &amp; Aerosinusitis</span></a>
-<a href="chapter-30.html" class="nav-item" data-ch="30"><span class="ch-number">30</span><span class="ch-title-text">Selection of Technique</span></a>
-  </div>
-</nav>
-<div id="sidebarOverlay" class="sidebar-overlay"></div>
 
-<div class="main-content">
+<div class="site-content">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> &raquo; <a href="index.html#sec-11">Section</a> &raquo; Chapter 15
+  </div>
+  
   <div class="chapter-header">
-    <div class="chapter-number">Chapter 15</div>
-    <h1>Management of Frontal Sinus Trauma Mohamad Raafat Chaaban and Bradford A. Woodworth Introduction The frontal sinus is the last sinus to develop, becomes radiologically detectable at the age of 8, and reaches adult size by 15</h1>
-    <div class="chapter-meta">11 pages</div>
+    <div class="ch-label">Chapter 15 &bull; 11 pages &bull; 12 topics</div>
+    <h1>Management of Frontal Sinus Trauma</h1>
   </div>
-
-  <div class="chapter-nav">
-    <a href="chapter-14.html" class="prev">&larr; Chapter 14</a>
-    <a href="chapter-16.html" class="next">Chapter 16 &rarr;</a>
+  
+  <div class="toc-wrapper">
+  <div class="toc-header">
+    <span class="toc-title">Contents of the Chapter</span>
+    <span class="toc-toggle open">&#9660;</span>
   </div>
-
+  <div class="toc-body open">
+    <ul><li><a href="#introduction" class="toc-h2">Introduction</a></li><li><a href="#initial-evaluation-and-management" class="toc-h2">Initial Evaluation and Management</a></li><li><a href="#observation" class="toc-h2">Observation</a></li><li><a href="#surgical-management" class="toc-h2">Surgical Management</a></li><li><a href="#anterior-table-fractures" class="toc-h2">Anterior Table Fractures</a></li><li><a href="#traditional-management" class="toc-h2">Traditional Management</a></li><li><a href="#transnasal-endoscopic-repair" class="toc-h2">Transnasal Endoscopic Repair</a></li><li><a href="#posterior-table-fractures" class="toc-h2">Posterior Table Fractures</a></li><li><a href="#traditional-management" class="toc-h2">Traditional Management</a></li><li><a href="#transnasal-endoscopic-repair" class="toc-h2">Transnasal Endoscopic Repair</a></li><li><a href="#postoperative-care" class="toc-h2">Postoperative Care</a></li><li><a href="#outcomes" class="toc-h2">Outcomes</a></li></ul>
+  </div>
+</div>
+  
+  <div class="chapter-nav top-nav">
+    <a href="chapter-14.html" class="prev">&larr; Ch 14: CSF Leaks</a>
+    <a href="chapter-16.html" class="next">Ch 16: Fibro-osseous Lesions &rarr;</a>
+  </div>
+  
   <div class="chapter-content">
-    <p>227</p>
-<p>© Springer Nature Switzerland AG 2019</p>
-<p>D. Lal, P. H. Hwang (eds.), Frontal Sinus Surgery, https://doi.org/10.1007/978-3-319-97022-6_15</p>
-<p>Management of Frontal Sinus</p>
-<p>Trauma</p>
-<p>Mohamad Raafat Chaaban</p>
-<p>and Bradford A. Woodworth</p>
-<p>Introduction</p>
+    <h2 id="introduction">Introduction</h2>
 <p>The frontal sinus is the last sinus to develop,</p>
 <p>becomes radiologically detectable at the age of 8,</p>
 <p>and reaches adult size by 15  years [1, 2]. The</p>
@@ -142,9 +116,7 @@
 <p>of Alabama at Birmingham, Gregory Fleming James</p>
 <p>Cystic Fibrosis Research Center,</p>
 <p>Birmingham, AL, USA</p>
-<p>15</p>
-<p>228</p>
-<p>Initial Evaluation and Management</p>
+<h2 id="initial-evaluation-and-management">Initial Evaluation and Management</h2>
 <p>Initial evaluation should focus on standard trauma</p>
 <p>protocol starting with assessment of the airway,</p>
 <p>breathing, and circulation. When patients are sta-</p>
@@ -178,7 +150,7 @@
 <p>wide spectrum of options is available ranging from</p>
 <p>observation for nondisplaced fractures to cranial-</p>
 <p>ization for comminuted posterior table fractures.</p>
-<p>Observation</p>
+<h2 id="observation">Observation</h2>
 <p>The decision on when to manage frontal sinus</p>
 <p>fractures expectantly depends on the degree of</p>
 <p>displacement, intracranial involvement, whether</p>
@@ -217,7 +189,7 @@
 <p>sinuses, CT scan is recommended to check for</p>
 <p>adequate aeration of the sinuses 6  weeks to</p>
 <p>3 months following the trauma.</p>
-<p>Surgical Management</p>
+<h2 id="surgical-management">Surgical Management</h2>
 <p>The surgical approach to maxillofacial trauma</p>
 <p>has evolved over the past several decades with</p>
 <p>the introduction of nasal endoscopes in the man-</p>
@@ -235,9 +207,8 @@
 <p>Table 15.1. There are several considerations for</p>
 <p>the different approaches used in frontal sinus</p>
 <p>fractures (Table  15.2); however there are four</p>
-<h4>main goals of surgical repair:</h4>
+<p>main goals of surgical repair:</p>
 <p>M. R. Chaaban and B. A. Woodworth</p>
-<p>229</p>
 <p>Table 15.1  Complications of frontal sinus fractures</p>
 <p>Complications of frontal sinus fractures</p>
 <p>Sinonasal</p>
@@ -265,7 +236,7 @@
 <p>Surgical approach</p>
 <p>Advantages</p>
 <p>Disadvantages</p>
-<h4>External approach:</h4>
+<p>External approach:</p>
 <p>Bitemporal/brow incisions</p>
 <p>approach with or without</p>
 <p>obliteration/cranialization</p>
@@ -328,8 +299,8 @@
 <p>injury and surgeon’s experience. Traditional as</p>
 <p>well as transnasal endoscopic repair of frontal</p>
 <p>sinus fractures are discussed below.</p>
-<p>Anterior Table Fractures</p>
-<p>Traditional Management</p>
+<h2 id="anterior-table-fractures">Anterior Table Fractures</h2>
+<h2 id="traditional-management">Traditional Management</h2>
 <p>Isolated anterior table fractures account for 33%</p>
 <p>of all frontal sinus fractures [33] and are usually</p>
 <p>the result of low-velocity injuries [33]. The man-</p>
@@ -340,7 +311,6 @@
 <p>Nondisplaced fractures with no injury to the</p>
 <p>frontal recess do not require surgery as they are</p>
 <p>15  Management of Frontal Sinus Trauma</p>
-<p>230</p>
 <p>generally not associated with sinus mucosal</p>
 <p>entrapment or mucocele formation. Minimally</p>
 <p>displaced fractures that result in minor aesthetic</p>
@@ -422,7 +392,7 @@
 <p>ing [37], camouflage techniques can usually</p>
 <p>obviate the need for extensive open reduction/</p>
 <p>internal fixation.</p>
-<p>Transnasal Endoscopic Repair</p>
+<h2 id="transnasal-endoscopic-repair">Transnasal Endoscopic Repair</h2>
 <p>Transnasal endoscopic reduction of anterior table</p>
 <p>fractures is a recently described technique that</p>
 <p>avoids using external incisions altogether and has</p>
@@ -437,15 +407,14 @@
 <p>or bilateral fractures. Timing of the repair within</p>
 <p>10  days is crucial for anterior table fractures</p>
 <p>M. R. Chaaban and B. A. Woodworth</p>
-<p>231</p>
 <p>since fibrosis and healing of the segments in their</p>
 <p>fractured position may be difficult to manually</p>
 <p>reduce after this time period. Even comminuted</p>
 <p>segments can be adequately reduced using this</p>
 <p>technique in combination with requisite internal</p>
 <p>support.</p>
-<p>Posterior Table Fractures</p>
-<p>Traditional Management</p>
+<h2 id="posterior-table-fractures">Posterior Table Fractures</h2>
+<h2 id="traditional-management">Traditional Management</h2>
 <p>Due to the tightly adherent dura and mucosal</p>
 <p>invaginations in the posterior table, the potential</p>
 <p>for CSF leak and long-term complications with</p>
@@ -467,12 +436,6 @@
 <p>with anterior table fractures. When both of these</p>
 <p>fractures are present, the external approach via a</p>
 <p>bi-coronal incision allows for identification of the</p>
-<p>a</p>
-<p>b</p>
-<p>c</p>
-<p>d</p>
-<p>e</p>
-<p>f</p>
 <p>Fig. 15.1  A displaced anterior table fracture after blunt</p>
 <p>trauma causing a brow divot (a). The fracture is reduced</p>
 <p>using a frontal curette and a 70 degree endoscope after</p>
@@ -482,7 +445,6 @@
 <p>ments on postoperative CT scan (f). (Copyright retained</p>
 <p>by Bradford A. Woodworth, MD)</p>
 <p>15  Management of Frontal Sinus Trauma</p>
-<p>232</p>
 <p>anterior table fracture segments allowing for an</p>
 <p>open reduction/internal fixation. For full exposure,</p>
 <p>outlining the extent of the frontal sinus preopera-</p>
@@ -512,7 +474,7 @@
 <p>Following repair of the fracture, the anterior table</p>
 <p>or craniotomy flap is replaced and repaired with</p>
 <p>titanium plates [18, 41].</p>
-<p>Transnasal Endoscopic Repair</p>
+<h2 id="transnasal-endoscopic-repair">Transnasal Endoscopic Repair</h2>
 <p>The advantages of transnasal endoscopic repair</p>
 <p>include maintenance of the FSDP, a unique oppor-</p>
 <p>tunity for postoperative surveillance, and lack of</p>
@@ -571,22 +533,13 @@
 <p>with an overlay graft. Following repair, silastic</p>
 <p>stents are placed in the frontal sinus and middle</p>
 <p>meatal spacers in the ethmoid cavity.</p>
-<p>Postoperative Care</p>
+<h2 id="postoperative-care">Postoperative Care</h2>
 <p>Patients should be monitored overnight in an ICU</p>
 <p>setting with frequent neurological checks follow-</p>
 <p>ing posterior table fracture repair. CSF leak repairs</p>
 <p>M. R. Chaaban and B. A. Woodworth</p>
-<p>233</p>
 <p>Fig. 15.2  Axial CT scans of a significantly comminuted crush fracture of the anterior and posterior table before (upper</p>
 <p>panel) and after (lower panel) reduction. (Copyright retained by Bradford A. Woodworth, MD)</p>
-<p>a</p>
-<p>b</p>
-<p>c</p>
-<p>d</p>
-<p>e</p>
-<p>f</p>
-<p>g</p>
-<p>h</p>
 <p>Fig. 15.3  Transnasal 70 degree endoscopic views of</p>
 <p>sequential surgical steps for the endoscopic repair in</p>
 <p>Fig. 15.4. After clearing the frontal recess bilaterally and</p>
@@ -602,18 +555,12 @@
 <p>support the grafts and the anterior table segments (h).</p>
 <p>(Copyright retained by Bradford A. Woodworth, MD)</p>
 <p>15  Management of Frontal Sinus Trauma</p>
-<p>234</p>
-<p>a</p>
-<p>b</p>
-<p>c</p>
-<p>d</p>
 <p>Fig. 15.4  Preoperative A-P view (a) demonstrates signifi-</p>
 <p>cant cosmetic deformity of the anterior table. Postoperative</p>
 <p>A-P (b) and oblique (c and d) views show complete</p>
 <p>­correction of the large depression. (Copyright retained by</p>
 <p>Bradford A. Woodworth, MD)</p>
 <p>M. R. Chaaban and B. A. Woodworth</p>
-<p>235</p>
 <p>are placed on IV ceftriaxone for 24 h and then con-</p>
 <p>verted to oral amoxicillin/clavulanate for 3 weeks</p>
 <p>postoperatively. Disruption of the FSDP is a very</p>
@@ -628,7 +575,7 @@
 <p>Valsalva. Patients should be educated to recognize</p>
 <p>symptoms of new CSF leak, as many iatrogenic</p>
 <p>leaks have a delayed presentation.</p>
-<p>Outcomes</p>
+<h2 id="outcomes">Outcomes</h2>
 <p>The management of posterior table fractures has</p>
 <p>remained controversial due to the lack of large</p>
 <p>prospective studies examining the long-term</p>
@@ -706,7 +653,6 @@
 <p>tures. Plast Reconstr Surg. 2005;115(6):79e–93e. dis-</p>
 <p>cussion 94e-95e</p>
 <p>15  Management of Frontal Sinus Trauma</p>
-<p>236</p>
 <p>3.	Danesh-Sani SA, Bavandi R, Esmaili M. Frontal sinus</p>
 <p>agenesis using computed tomography. J Craniofac</p>
 <p>Surg. 2011;22(6):e48–51.</p>
@@ -754,7 +700,7 @@
 <p>17.	Rohrich RJ, Hollier LH.  Management of frontal</p>
 <p>sinus fractures. Changing concepts. Clin Plast Surg.</p>
 <p>1992;19(1):219–32.</p>
-<h4>18.	Enepekides D, Donald P.  Frontal sinus trauma. In:</h4>
+<p>18.	Enepekides D, Donald P.  Frontal sinus trauma. In:</p>
 <p>Stewart M, editor. Head, face, and neck trauma: com-</p>
 <p>prehensive management. New York: Thieme Medical</p>
 <p>Publishers; 2005. p. 26–39.</p>
@@ -780,7 +726,7 @@
 <p>25.	Kellman RM, Cienfuegos R. Endoscopic approaches</p>
 <p>to subcondylar fractures of the mandible. Facial Plast</p>
 <p>Surg. 2009;25(1):23–8.</p>
-<h4>26.	Kim KK, et al. Endoscopic repair of anterior table:</h4>
+<p>26.	Kim KK, et al. Endoscopic repair of anterior table:</p>
 <p>frontal sinus fractures with a Medpor implant.</p>
 <p>Otolaryngol Head Neck Surg. 2007;136(4):568–72.</p>
 <p>27.	Lee CH, et al. A cadaveric and clinical evaluation of</p>
@@ -833,7 +779,6 @@
 <p>41.	Rice DH. Management of frontal sinus fractures. Curr</p>
 <p>Opin Otolaryngol Head Neck Surg. 2004;12(1):46–8.</p>
 <p>M. R. Chaaban and B. A. Woodworth</p>
-<p>237</p>
 <p>42.	Verwoerd CD.  Present day treatment of nasal frac-</p>
 <p>tures: closed versus open reduction. Facial Plast Surg.</p>
 <p>1992;8(4):220–3.</p>
@@ -892,7 +837,7 @@
 <p>graft for endoscopic skull base reconstruction. Int</p>
 <p>Forum Allergy Rhinol. 2013;3(11):928–32.</p>
 <p>59.	Hadad G, et  al. A novel reconstructive technique</p>
-<h4>after endoscopic expanded endonasal approaches:</h4>
+<p>after endoscopic expanded endonasal approaches:</p>
 <p>vascular pedicle nasoseptal flap. Laryngoscope.</p>
 <p>2006;116(10):1882–6.</p>
 <p>60.	Virgin F, et al. Frontal sinus skull base defect repair</p>
@@ -944,20 +889,28 @@
 <p>Neck Surg. 2014;15(1):159–63.</p>
 <p>15  Management of Frontal Sinus Trauma</p>
   </div>
-
-  <div class="chapter-nav">
-    <a href="chapter-14.html" class="prev">&larr; Chapter 14</a>
-    <a href="chapter-16.html" class="next">Chapter 16 &rarr;</a>
+  
+  <div class="chapter-nav bottom-nav">
+    <a href="chapter-14.html" class="prev">&larr; Ch 14: CSF Leaks</a>
+    <a href="chapter-16.html" class="next">Ch 16: Fibro-osseous Lesions &rarr;</a>
   </div>
-
+  
   <footer class="site-footer">
   <p>Frontal Sinus Surgery: A Systematic Approach &mdash; Educational Resource for ENT Residents</p>
-  <p>Based on the textbook by Lal, Hwang &amp; Lund (Springer, 2019)</p>
+  <p>Based on the textbook by Lal, Hwang &amp; Lund (Springer, 2019) | <a href="https://github.com/drducphan148-svg/frontal-sinus-surgery" target="_blank">GitHub</a></p>
 </footer>
 </div>
 
-<button id="backToTop" class="back-to-top" title="Back to top">&uarr;</button>
-<div id="readingProgress" style="position:fixed;top:64px;left:0;height:3px;background:var(--accent);z-index:999;width:0%;transition:width 0.1s;"></div>
+<div id="searchOverlay" class="search-overlay"></div>
+<div id="searchPanel" class="search-panel">
+  <div class="search-panel-header">
+    <span>Search Chapters</span>
+    <input type="text" id="searchInputMain" placeholder="Type keyword..." autocomplete="off" />
+    <button class="close-btn" onclick="closeSearch()">&times;</button>
+  </div>
+  <div id="searchResultsPanel" class="search-results-list"></div>
+</div>
+<button id="backTop" class="back-top" title="Back to top">&uarr;</button>
 <script src="js/app.js"></script>
 </body>
 </html>
