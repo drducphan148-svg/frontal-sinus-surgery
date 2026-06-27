@@ -11,16 +11,40 @@ import os
 WEBSITE_DIR = "/Users/phanduc/Desktop/RHINOLOGY 2ND/frontal-sinus-surgery-website"
 DATA_FILE = os.path.join(WEBSITE_DIR, "data", "chapters.json")
 
-def extract_topics(content):
-    """Extract H2 headings from HTML content for TOC entries."""
+def slugify(text):
+    """Convert heading text to a URL-friendly anchor ID."""
+    text = re.sub(r'<[^>]+>', '', text)  # strip any HTML
+    slug = text.lower().strip()
+    slug = re.sub(r'[^a-z0-9]+', '-', slug)
+    slug = slug.strip('-')
+    return slug or "heading"
+
+def process_content(content):
+    """Add id attributes to all <h2> and <h3> tags.
+    Returns (modified_content, [(id, title, level), ...]).
+    """
     topics = []
-    for match in re.finditer(r'<h2[^>]*id="([^"]*)"[^>]*>([^<]+)</h2>', content, re.IGNORECASE):
-        hid = match.group(1)
-        title = match.group(2).strip()
-        # Clean up any embedded markup in the title
-        title = re.sub(r'<[^>]+>', '', title)
-        topics.append((hid, title))
-    return topics
+    used_ids = set()
+
+    def replacer(match):
+        tag = match.group(1)     # e.g. "h2" or "h3"
+        inner = match.group(2)   # text between opening and closing tag
+        title = re.sub(r'<[^>]+>', '', inner).strip()
+
+        # generate unique slug
+        slug = slugify(title)
+        base = slug
+        counter = 1
+        while slug in used_ids:
+            slug = f"{base}-{counter}"
+            counter += 1
+        used_ids.add(slug)
+
+        topics.append((slug, title, tag))
+        return f'<{tag} id="{slug}">{inner}</{tag}>'
+
+    modified = re.sub(r'<(h[23])>(.*?)</\1>', replacer, content, flags=re.DOTALL)
+    return modified, topics
 
 def generate_page(ch, prev_num, next_num, section_label):
     """Generate a complete chapter HTML page."""
@@ -29,14 +53,15 @@ def generate_page(ch, prev_num, next_num, section_label):
     pages = ch["pages"]
     content = ch["content"]
     
-    # Extract topics for TOC
-    topics = extract_topics(content)
-    topic_count = len(topics)
+    # Add heading IDs and extract TOC topics
+    modified_content, topics = process_content(content)
+    topic_count = len([t for t in topics if t[2] == "h2"])
     
     # Generate TOC HTML
     toc_items = ""
-    for hid, htitle in topics:
-        toc_items += f'<li><a href="#{hid}" class="toc-h2">{htitle}</a></li>'
+    for hid, htitle, tag in topics:
+        cls = "toc-h2" if tag == "h2" else "toc-h3"
+        toc_items += f'<li><a href="#{hid}" class="{cls}">{htitle}</a></li>'
     
     # Previous / Next navigation
     prev_html = ""
@@ -118,7 +143,7 @@ def generate_page(ch, prev_num, next_num, section_label):
   </div>
   
   <div class="chapter-content">
-    {content}
+    {modified_content}
   </div>
   
   <div class="chapter-nav bottom-nav">
