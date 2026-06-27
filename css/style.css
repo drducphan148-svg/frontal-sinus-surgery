@@ -463,35 +463,34 @@ img { max-width: 100%; height: auto; }
   font-size: 13px;
 }
 
-/* --- Image Gallery --- */
-.chapter-figures { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
-.chapter-figures h2 { font-size: 20px; font-weight: 600; color: var(--accent-purple); margin-bottom: 16px; }
-.fig-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
-}
-.fig-item {
+/* --- Inline Figures --- */
+.inline-figure {
+  margin: 24px 0;
+  padding: 12px;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  overflow: hidden;
-  transition: border-color 0.2s;
+  text-align: center;
 }
-.fig-item:hover { border-color: var(--accent-purple); }
-.fig-item a { display: block; }
-.fig-item img {
+.inline-figure a { display: block; }
+.inline-figure img {
   display: block;
-  width: 100%;
+  max-width: 100%;
   height: auto;
+  margin: 0 auto;
+  border-radius: 4px;
   cursor: pointer;
 }
-.fig-caption {
-  padding: 8px 12px;
+.inline-figure figcaption {
+  margin-top: 8px;
   font-size: 12px;
   color: var(--text-dim);
   line-height: 1.4;
+  font-style: italic;
 }
+/* --- Multiple inline figures can be grouped without extra gap --- */
+.inline-figure + .inline-figure { margin-top: -12px; }
+
 /* Lightbox overlay */
 .lightbox {
   display: none;
@@ -523,10 +522,6 @@ img { max-width: 100%; height: auto; }
   font-size: 13px;
   white-space: nowrap;
 }
-@media (max-width: 700px) {
-  .fig-grid { grid-template-columns: 1fr; }
-}
-
 /* --- Back to Top --- */
 .back-top {
   position: fixed;

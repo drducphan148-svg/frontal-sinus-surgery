@@ -88,7 +88,8 @@ for ch_num in sorted(chapter_pdfs.keys()):
                 "width": w,
                 "height": h,
                 "caption": "",  # To be filled manually
-                "label": f"Figure {ch_num}.{img_counter}"
+                "label": f"Figure {ch_num}.{img_counter}",
+                "section": ""  # Optional: heading ID to place image inline under
             })
     
     doc.close()

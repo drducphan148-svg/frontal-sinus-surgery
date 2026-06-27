@@ -144,9 +144,7 @@ def generate_page(ch, prev_num, next_num, section_label):
   </div>
   
   <div class="chapter-content">
-    {modified_content}
-    
-    {build_image_gallery(num)}
+    {inject_images_into_content(modified_content, topics, [img for img in images_registry if img["ch"] == num], num)}
   </div>
   
   <div class="chapter-nav bottom-nav">
@@ -207,37 +205,93 @@ images_registry = []
 if os.path.exists(IMAGES_FILE):
     with open(IMAGES_FILE, "r", encoding="utf-8") as f:
         images_registry = json.load(f)
+
+def make_figure_html(img):
+    """Build an inline <figure> element for one image."""
+    label = img.get("label", "Figure")
+    caption = img.get("caption", "")
+    filepath = img["file"]
+    w = img.get("width", 0)
+    h = img.get("height", 0)
+    cap_text = f"{label}: {caption}" if caption else label
+    fig = f'''<figure class="inline-figure">
+  <a href="{filepath}" class="fig-link" data-label="{label}">
+    <img src="{filepath}" alt="{label}" loading="lazy" width="{w}" height="{h}">
+  </a>
+  <figcaption>{cap_text}</figcaption>
+</figure>'''
+    return fig
+
+def inject_images_into_content(modified_content, topics, chapter_images, ch_num):
+    """Insert chapter images inline into the correct content sections.
     
-def build_image_gallery(ch_num):
-    """Build HTML for the image gallery of a chapter."""
-    chapter_images = [img for img in images_registry if img["ch"] == ch_num]
+    Strategy:
+      - Images with an explicit 'section' field are placed under that heading.
+      - Remaining images are distributed proportionally by page order
+        across the h2 sections of the chapter.
+      - If no h2 headings exist, all images are appended at the end.
+    """
     if not chapter_images:
-        return ""
+        return modified_content
     
-    items_html = ""
-    for img in chapter_images:
-        label = img.get("label", f"Figure")
-        caption = img.get("caption", "")
-        filepath = img["file"]
-        w = img.get("width", 0)
-        h = img.get("height", 0)
-        
-        caption_html = f'<div class="fig-caption">{label}{": " + caption if caption else ""}</div>'
-        
-        items_html += f'''<div class="fig-item">
-    <a href="{filepath}" class="fig-link" data-label="{label}">
-      <img src="{filepath}" alt="{label}" loading="lazy" width="{w}" height="{h}">
-    </a>
-    {caption_html}
-  </div>'''
+    # Sort by page number (ascending)
+    chapter_images.sort(key=lambda x: (x.get("page", 0), x.get("file", "")))
     
-    gallery = f'''<div class="chapter-figures">
-  <h2 id="figures-illustrations">Figures &amp; Illustrations</h2>
-  <div class="fig-grid">
-    {items_html}
-  </div>
-</div>'''
-    return gallery
+    # Separate explicit-section images from auto-distributed ones
+    explicit = [img for img in chapter_images if img.get("section")]
+    auto = [img for img in chapter_images if not img.get("section")]
+    
+    # Get h2 heading IDs (major sections)
+    h2_ids = [hid for hid, title, tag in topics if tag == "h2"]
+    
+    if not h2_ids:
+        # No sections: append everything at the end
+        all_html = "\n".join(make_figure_html(img) for img in chapter_images)
+        return modified_content + "\n\n" + all_html
+    
+    # ---- Assign auto images to sections proportionally ----
+    section_images = {hid: [] for hid in h2_ids}
+    
+    if auto:
+        num_sections = len(h2_ids)
+        for i, img in enumerate(auto):
+            # Distribute proportionally: first images → first sections
+            idx = (i * num_sections) // len(auto)
+            if idx >= num_sections:
+                idx = num_sections - 1
+            section_images[h2_ids[idx]].append(img)
+    
+    # ---- Add explicit-section images ----
+    for img in explicit:
+        sec = img["section"]
+        if sec in section_images:
+            section_images[sec].append(img)
+        elif h2_ids:
+            # Fallback: put under first section
+            section_images[h2_ids[0]].append(img)
+    
+    # ---- Inject images into content (reverse order to preserve positions) ----
+    result = modified_content
+    
+    for i in range(len(h2_ids) - 1, -1, -1):
+        hid = h2_ids[i]
+        imgs = section_images.get(hid, [])
+        if not imgs:
+            continue
+        
+        images_block = "\n".join(make_figure_html(img) for img in imgs)
+        
+        if i < len(h2_ids) - 1:
+            # Place before the **next** h2 heading
+            next_hid = h2_ids[i + 1]
+            pattern = f'<h2 id="{next_hid}">'
+            result = result.replace(pattern, images_block + "\n\n" + pattern, 1)
+        else:
+            # Last section: place before </div> ending chapter-content
+            # Actually just append after last section content
+            result += "\n\n" + images_block
+    
+    return result
 
 def get_section_id(num):
     for (start, end), label in SECTION_MAP.items():
