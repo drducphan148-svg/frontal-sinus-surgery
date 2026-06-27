@@ -133,6 +133,47 @@ function escapeHtml(text) {
   return div.innerHTML;
 }
 
+// ===== LIGHTBOX =====
+document.addEventListener('DOMContentLoaded', function() {
+  // Create lightbox elements
+  var lb = document.createElement('div');
+  lb.className = 'lightbox';
+  lb.id = 'lightbox';
+  lb.innerHTML = '<img src="" alt=""><div class="lb-caption"></div>';
+  document.body.appendChild(lb);
+  
+  var lbImg = lb.querySelector('img');
+  var lbCap = lb.querySelector('.lb-caption');
+  
+  // Open lightbox on image link click
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.fig-link');
+    if (!link) return;
+    e.preventDefault();
+    lbImg.src = link.getAttribute('href');
+    var label = link.getAttribute('data-label') || '';
+    lbCap.textContent = label;
+    lb.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  });
+  
+  // Close on click outside image
+  lb.addEventListener('click', function(e) {
+    if (e.target === lb) {
+      lb.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  });
+  
+  // Close on Escape
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) {
+      lb.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  });
+});
+
 // Keyboard shortcuts
 document.addEventListener('keydown', function(e) {
   // Ctrl+K or Cmd+K to open search

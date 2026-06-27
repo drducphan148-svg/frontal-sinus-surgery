@@ -1,0 +1,2756 @@
+[
+  {
+    "ch": 1,
+    "page": 2,
+    "file": "images/ch1/img-001.jpg",
+    "width": 839,
+    "height": 429,
+    "caption": "",
+    "label": "Figure 1.1"
+  },
+  {
+    "ch": 1,
+    "page": 3,
+    "file": "images/ch1/img-002.jpg",
+    "width": 422,
+    "height": 373,
+    "caption": "",
+    "label": "Figure 1.2"
+  },
+  {
+    "ch": 1,
+    "page": 3,
+    "file": "images/ch1/img-003.jpg",
+    "width": 464,
+    "height": 352,
+    "caption": "",
+    "label": "Figure 1.3"
+  },
+  {
+    "ch": 1,
+    "page": 3,
+    "file": "images/ch1/img-004.jpg",
+    "width": 373,
+    "height": 353,
+    "caption": "",
+    "label": "Figure 1.4"
+  },
+  {
+    "ch": 1,
+    "page": 5,
+    "file": "images/ch1/img-005.jpg",
+    "width": 839,
+    "height": 641,
+    "caption": "",
+    "label": "Figure 1.5"
+  },
+  {
+    "ch": 1,
+    "page": 6,
+    "file": "images/ch1/img-006.jpg",
+    "width": 839,
+    "height": 278,
+    "caption": "",
+    "label": "Figure 1.6"
+  },
+  {
+    "ch": 1,
+    "page": 8,
+    "file": "images/ch1/img-007.jpg",
+    "width": 839,
+    "height": 814,
+    "caption": "",
+    "label": "Figure 1.7"
+  },
+  {
+    "ch": 2,
+    "page": 2,
+    "file": "images/ch2/img-001.jpg",
+    "width": 839,
+    "height": 449,
+    "caption": "",
+    "label": "Figure 2.1"
+  },
+  {
+    "ch": 2,
+    "page": 3,
+    "file": "images/ch2/img-002.jpg",
+    "width": 756,
+    "height": 641,
+    "caption": "",
+    "label": "Figure 2.2"
+  },
+  {
+    "ch": 2,
+    "page": 3,
+    "file": "images/ch2/img-003.jpg",
+    "width": 408,
+    "height": 351,
+    "caption": "",
+    "label": "Figure 2.3"
+  },
+  {
+    "ch": 2,
+    "page": 4,
+    "file": "images/ch2/img-004.jpg",
+    "width": 839,
+    "height": 302,
+    "caption": "",
+    "label": "Figure 2.4"
+  },
+  {
+    "ch": 2,
+    "page": 4,
+    "file": "images/ch2/img-005.jpg",
+    "width": 408,
+    "height": 366,
+    "caption": "",
+    "label": "Figure 2.5"
+  },
+  {
+    "ch": 2,
+    "page": 5,
+    "file": "images/ch2/img-006.jpg",
+    "width": 839,
+    "height": 582,
+    "caption": "",
+    "label": "Figure 2.6"
+  },
+  {
+    "ch": 2,
+    "page": 6,
+    "file": "images/ch2/img-007.jpg",
+    "width": 756,
+    "height": 492,
+    "caption": "",
+    "label": "Figure 2.7"
+  },
+  {
+    "ch": 2,
+    "page": 6,
+    "file": "images/ch2/img-008.jpg",
+    "width": 839,
+    "height": 361,
+    "caption": "",
+    "label": "Figure 2.8"
+  },
+  {
+    "ch": 2,
+    "page": 7,
+    "file": "images/ch2/img-009.jpg",
+    "width": 839,
+    "height": 446,
+    "caption": "",
+    "label": "Figure 2.9"
+  },
+  {
+    "ch": 2,
+    "page": 8,
+    "file": "images/ch2/img-010.jpg",
+    "width": 408,
+    "height": 341,
+    "caption": "",
+    "label": "Figure 2.10"
+  },
+  {
+    "ch": 2,
+    "page": 10,
+    "file": "images/ch2/img-011.jpg",
+    "width": 839,
+    "height": 854,
+    "caption": "",
+    "label": "Figure 2.11"
+  },
+  {
+    "ch": 2,
+    "page": 11,
+    "file": "images/ch2/img-012.jpg",
+    "width": 839,
+    "height": 335,
+    "caption": "",
+    "label": "Figure 2.12"
+  },
+  {
+    "ch": 2,
+    "page": 12,
+    "file": "images/ch2/img-013.jpg",
+    "width": 839,
+    "height": 422,
+    "caption": "",
+    "label": "Figure 2.13"
+  },
+  {
+    "ch": 2,
+    "page": 13,
+    "file": "images/ch2/img-014.jpg",
+    "width": 839,
+    "height": 532,
+    "caption": "",
+    "label": "Figure 2.14"
+  },
+  {
+    "ch": 2,
+    "page": 14,
+    "file": "images/ch2/img-015.jpg",
+    "width": 408,
+    "height": 360,
+    "caption": "",
+    "label": "Figure 2.15"
+  },
+  {
+    "ch": 3,
+    "page": 3,
+    "file": "images/ch3/img-001.jpg",
+    "width": 839,
+    "height": 417,
+    "caption": "",
+    "label": "Figure 3.1"
+  },
+  {
+    "ch": 3,
+    "page": 3,
+    "file": "images/ch3/img-002.jpg",
+    "width": 839,
+    "height": 277,
+    "caption": "",
+    "label": "Figure 3.2"
+  },
+  {
+    "ch": 3,
+    "page": 4,
+    "file": "images/ch3/img-003.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.3"
+  },
+  {
+    "ch": 3,
+    "page": 4,
+    "file": "images/ch3/img-004.jpg",
+    "width": 839,
+    "height": 558,
+    "caption": "",
+    "label": "Figure 3.4"
+  },
+  {
+    "ch": 3,
+    "page": 5,
+    "file": "images/ch3/img-005.jpg",
+    "width": 408,
+    "height": 408,
+    "caption": "",
+    "label": "Figure 3.5"
+  },
+  {
+    "ch": 3,
+    "page": 5,
+    "file": "images/ch3/img-006.jpg",
+    "width": 408,
+    "height": 408,
+    "caption": "",
+    "label": "Figure 3.6"
+  },
+  {
+    "ch": 3,
+    "page": 6,
+    "file": "images/ch3/img-007.jpg",
+    "width": 839,
+    "height": 420,
+    "caption": "",
+    "label": "Figure 3.7"
+  },
+  {
+    "ch": 3,
+    "page": 7,
+    "file": "images/ch3/img-008.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.8"
+  },
+  {
+    "ch": 3,
+    "page": 8,
+    "file": "images/ch3/img-009.jpg",
+    "width": 839,
+    "height": 418,
+    "caption": "",
+    "label": "Figure 3.9"
+  },
+  {
+    "ch": 3,
+    "page": 9,
+    "file": "images/ch3/img-010.jpg",
+    "width": 839,
+    "height": 419,
+    "caption": "",
+    "label": "Figure 3.10"
+  },
+  {
+    "ch": 3,
+    "page": 9,
+    "file": "images/ch3/img-011.jpg",
+    "width": 839,
+    "height": 420,
+    "caption": "",
+    "label": "Figure 3.11"
+  },
+  {
+    "ch": 3,
+    "page": 10,
+    "file": "images/ch3/img-012.jpg",
+    "width": 839,
+    "height": 419,
+    "caption": "",
+    "label": "Figure 3.12"
+  },
+  {
+    "ch": 3,
+    "page": 10,
+    "file": "images/ch3/img-013.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.13"
+  },
+  {
+    "ch": 3,
+    "page": 11,
+    "file": "images/ch3/img-014.jpg",
+    "width": 839,
+    "height": 419,
+    "caption": "",
+    "label": "Figure 3.14"
+  },
+  {
+    "ch": 3,
+    "page": 12,
+    "file": "images/ch3/img-015.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.15"
+  },
+  {
+    "ch": 3,
+    "page": 12,
+    "file": "images/ch3/img-016.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.16"
+  },
+  {
+    "ch": 3,
+    "page": 13,
+    "file": "images/ch3/img-017.jpg",
+    "width": 839,
+    "height": 417,
+    "caption": "",
+    "label": "Figure 3.17"
+  },
+  {
+    "ch": 3,
+    "page": 13,
+    "file": "images/ch3/img-018.jpg",
+    "width": 408,
+    "height": 408,
+    "caption": "",
+    "label": "Figure 3.18"
+  },
+  {
+    "ch": 3,
+    "page": 15,
+    "file": "images/ch3/img-019.jpg",
+    "width": 839,
+    "height": 843,
+    "caption": "",
+    "label": "Figure 3.19"
+  },
+  {
+    "ch": 3,
+    "page": 16,
+    "file": "images/ch3/img-020.jpg",
+    "width": 839,
+    "height": 561,
+    "caption": "",
+    "label": "Figure 3.20"
+  },
+  {
+    "ch": 3,
+    "page": 18,
+    "file": "images/ch3/img-021.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.21"
+  },
+  {
+    "ch": 3,
+    "page": 18,
+    "file": "images/ch3/img-022.jpg",
+    "width": 839,
+    "height": 421,
+    "caption": "",
+    "label": "Figure 3.22"
+  },
+  {
+    "ch": 3,
+    "page": 19,
+    "file": "images/ch3/img-023.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.23"
+  },
+  {
+    "ch": 3,
+    "page": 20,
+    "file": "images/ch3/img-024.jpg",
+    "width": 839,
+    "height": 419,
+    "caption": "",
+    "label": "Figure 3.24"
+  },
+  {
+    "ch": 3,
+    "page": 20,
+    "file": "images/ch3/img-025.jpg",
+    "width": 408,
+    "height": 408,
+    "caption": "",
+    "label": "Figure 3.25"
+  },
+  {
+    "ch": 3,
+    "page": 21,
+    "file": "images/ch3/img-026.jpg",
+    "width": 839,
+    "height": 420,
+    "caption": "",
+    "label": "Figure 3.26"
+  },
+  {
+    "ch": 3,
+    "page": 22,
+    "file": "images/ch3/img-027.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.27"
+  },
+  {
+    "ch": 3,
+    "page": 23,
+    "file": "images/ch3/img-028.jpg",
+    "width": 839,
+    "height": 839,
+    "caption": "",
+    "label": "Figure 3.28"
+  },
+  {
+    "ch": 3,
+    "page": 24,
+    "file": "images/ch3/img-029.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 3.29"
+  },
+  {
+    "ch": 3,
+    "page": 24,
+    "file": "images/ch3/img-030.jpg",
+    "width": 839,
+    "height": 420,
+    "caption": "",
+    "label": "Figure 3.30"
+  },
+  {
+    "ch": 4,
+    "page": 4,
+    "file": "images/ch4/img-001.jpg",
+    "width": 839,
+    "height": 647,
+    "caption": "",
+    "label": "Figure 4.1"
+  },
+  {
+    "ch": 4,
+    "page": 5,
+    "file": "images/ch4/img-002.jpg",
+    "width": 839,
+    "height": 557,
+    "caption": "",
+    "label": "Figure 4.2"
+  },
+  {
+    "ch": 4,
+    "page": 6,
+    "file": "images/ch4/img-003.jpg",
+    "width": 839,
+    "height": 631,
+    "caption": "",
+    "label": "Figure 4.3"
+  },
+  {
+    "ch": 4,
+    "page": 7,
+    "file": "images/ch4/img-004.jpg",
+    "width": 713,
+    "height": 486,
+    "caption": "",
+    "label": "Figure 4.4"
+  },
+  {
+    "ch": 4,
+    "page": 7,
+    "file": "images/ch4/img-005.jpg",
+    "width": 713,
+    "height": 536,
+    "caption": "",
+    "label": "Figure 4.5"
+  },
+  {
+    "ch": 4,
+    "page": 8,
+    "file": "images/ch4/img-006.jpg",
+    "width": 839,
+    "height": 543,
+    "caption": "",
+    "label": "Figure 4.6"
+  },
+  {
+    "ch": 4,
+    "page": 9,
+    "file": "images/ch4/img-007.jpg",
+    "width": 755,
+    "height": 461,
+    "caption": "",
+    "label": "Figure 4.7"
+  },
+  {
+    "ch": 4,
+    "page": 9,
+    "file": "images/ch4/img-008.jpg",
+    "width": 755,
+    "height": 505,
+    "caption": "",
+    "label": "Figure 4.8"
+  },
+  {
+    "ch": 4,
+    "page": 11,
+    "file": "images/ch4/img-009.jpg",
+    "width": 839,
+    "height": 1124,
+    "caption": "",
+    "label": "Figure 4.9"
+  },
+  {
+    "ch": 4,
+    "page": 12,
+    "file": "images/ch4/img-010.jpg",
+    "width": 839,
+    "height": 1123,
+    "caption": "",
+    "label": "Figure 4.10"
+  },
+  {
+    "ch": 4,
+    "page": 13,
+    "file": "images/ch4/img-011.jpg",
+    "width": 839,
+    "height": 1104,
+    "caption": "",
+    "label": "Figure 4.11"
+  },
+  {
+    "ch": 4,
+    "page": 14,
+    "file": "images/ch4/img-012.jpg",
+    "width": 839,
+    "height": 1049,
+    "caption": "",
+    "label": "Figure 4.12"
+  },
+  {
+    "ch": 4,
+    "page": 15,
+    "file": "images/ch4/img-013.jpg",
+    "width": 839,
+    "height": 1050,
+    "caption": "",
+    "label": "Figure 4.13"
+  },
+  {
+    "ch": 4,
+    "page": 16,
+    "file": "images/ch4/img-014.jpg",
+    "width": 839,
+    "height": 1057,
+    "caption": "",
+    "label": "Figure 4.14"
+  },
+  {
+    "ch": 5,
+    "page": 2,
+    "file": "images/ch5/img-001.jpg",
+    "width": 839,
+    "height": 711,
+    "caption": "",
+    "label": "Figure 5.1"
+  },
+  {
+    "ch": 5,
+    "page": 3,
+    "file": "images/ch5/img-002.jpg",
+    "width": 839,
+    "height": 501,
+    "caption": "",
+    "label": "Figure 5.2"
+  },
+  {
+    "ch": 5,
+    "page": 4,
+    "file": "images/ch5/img-003.jpg",
+    "width": 839,
+    "height": 484,
+    "caption": "",
+    "label": "Figure 5.3"
+  },
+  {
+    "ch": 5,
+    "page": 4,
+    "file": "images/ch5/img-004.jpg",
+    "width": 839,
+    "height": 552,
+    "caption": "",
+    "label": "Figure 5.4"
+  },
+  {
+    "ch": 5,
+    "page": 5,
+    "file": "images/ch5/img-005.jpg",
+    "width": 839,
+    "height": 446,
+    "caption": "",
+    "label": "Figure 5.5"
+  },
+  {
+    "ch": 5,
+    "page": 5,
+    "file": "images/ch5/img-006.jpg",
+    "width": 839,
+    "height": 576,
+    "caption": "",
+    "label": "Figure 5.6"
+  },
+  {
+    "ch": 5,
+    "page": 6,
+    "file": "images/ch5/img-007.jpg",
+    "width": 839,
+    "height": 481,
+    "caption": "",
+    "label": "Figure 5.7"
+  },
+  {
+    "ch": 5,
+    "page": 7,
+    "file": "images/ch5/img-008.jpg",
+    "width": 839,
+    "height": 473,
+    "caption": "",
+    "label": "Figure 5.8"
+  },
+  {
+    "ch": 5,
+    "page": 8,
+    "file": "images/ch5/img-009.jpg",
+    "width": 839,
+    "height": 687,
+    "caption": "",
+    "label": "Figure 5.9"
+  },
+  {
+    "ch": 6,
+    "page": 2,
+    "file": "images/ch6/img-001.jpg",
+    "width": 839,
+    "height": 609,
+    "caption": "",
+    "label": "Figure 6.1"
+  },
+  {
+    "ch": 6,
+    "page": 4,
+    "file": "images/ch6/img-002.jpg",
+    "width": 839,
+    "height": 354,
+    "caption": "",
+    "label": "Figure 6.2"
+  },
+  {
+    "ch": 6,
+    "page": 5,
+    "file": "images/ch6/img-003.jpg",
+    "width": 840,
+    "height": 253,
+    "caption": "",
+    "label": "Figure 6.3"
+  },
+  {
+    "ch": 6,
+    "page": 6,
+    "file": "images/ch6/img-004.jpg",
+    "width": 839,
+    "height": 431,
+    "caption": "",
+    "label": "Figure 6.4"
+  },
+  {
+    "ch": 6,
+    "page": 6,
+    "file": "images/ch6/img-005.jpg",
+    "width": 839,
+    "height": 599,
+    "caption": "",
+    "label": "Figure 6.5"
+  },
+  {
+    "ch": 6,
+    "page": 7,
+    "file": "images/ch6/img-006.jpg",
+    "width": 839,
+    "height": 336,
+    "caption": "",
+    "label": "Figure 6.6"
+  },
+  {
+    "ch": 6,
+    "page": 7,
+    "file": "images/ch6/img-007.jpg",
+    "width": 839,
+    "height": 699,
+    "caption": "",
+    "label": "Figure 6.7"
+  },
+  {
+    "ch": 6,
+    "page": 8,
+    "file": "images/ch6/img-008.jpg",
+    "width": 839,
+    "height": 824,
+    "caption": "",
+    "label": "Figure 6.8"
+  },
+  {
+    "ch": 6,
+    "page": 9,
+    "file": "images/ch6/img-009.jpg",
+    "width": 839,
+    "height": 455,
+    "caption": "",
+    "label": "Figure 6.9"
+  },
+  {
+    "ch": 6,
+    "page": 11,
+    "file": "images/ch6/img-010.jpg",
+    "width": 839,
+    "height": 596,
+    "caption": "",
+    "label": "Figure 6.10"
+  },
+  {
+    "ch": 6,
+    "page": 12,
+    "file": "images/ch6/img-011.jpg",
+    "width": 839,
+    "height": 626,
+    "caption": "",
+    "label": "Figure 6.11"
+  },
+  {
+    "ch": 6,
+    "page": 13,
+    "file": "images/ch6/img-012.jpg",
+    "width": 839,
+    "height": 1121,
+    "caption": "",
+    "label": "Figure 6.12"
+  },
+  {
+    "ch": 6,
+    "page": 14,
+    "file": "images/ch6/img-013.jpg",
+    "width": 839,
+    "height": 685,
+    "caption": "",
+    "label": "Figure 6.13"
+  },
+  {
+    "ch": 6,
+    "page": 16,
+    "file": "images/ch6/img-014.jpg",
+    "width": 839,
+    "height": 330,
+    "caption": "",
+    "label": "Figure 6.14"
+  },
+  {
+    "ch": 6,
+    "page": 16,
+    "file": "images/ch6/img-015.jpg",
+    "width": 839,
+    "height": 708,
+    "caption": "",
+    "label": "Figure 6.15"
+  },
+  {
+    "ch": 6,
+    "page": 17,
+    "file": "images/ch6/img-016.jpg",
+    "width": 839,
+    "height": 671,
+    "caption": "",
+    "label": "Figure 6.16"
+  },
+  {
+    "ch": 6,
+    "page": 18,
+    "file": "images/ch6/img-017.jpg",
+    "width": 839,
+    "height": 701,
+    "caption": "",
+    "label": "Figure 6.17"
+  },
+  {
+    "ch": 6,
+    "page": 18,
+    "file": "images/ch6/img-018.jpg",
+    "width": 839,
+    "height": 208,
+    "caption": "",
+    "label": "Figure 6.18"
+  },
+  {
+    "ch": 6,
+    "page": 20,
+    "file": "images/ch6/img-019.jpg",
+    "width": 839,
+    "height": 446,
+    "caption": "",
+    "label": "Figure 6.19"
+  },
+  {
+    "ch": 6,
+    "page": 20,
+    "file": "images/ch6/img-020.jpg",
+    "width": 839,
+    "height": 445,
+    "caption": "",
+    "label": "Figure 6.20"
+  },
+  {
+    "ch": 6,
+    "page": 21,
+    "file": "images/ch6/img-021.jpg",
+    "width": 839,
+    "height": 446,
+    "caption": "",
+    "label": "Figure 6.21"
+  },
+  {
+    "ch": 6,
+    "page": 21,
+    "file": "images/ch6/img-022.jpg",
+    "width": 839,
+    "height": 440,
+    "caption": "",
+    "label": "Figure 6.22"
+  },
+  {
+    "ch": 6,
+    "page": 22,
+    "file": "images/ch6/img-023.jpg",
+    "width": 606,
+    "height": 494,
+    "caption": "",
+    "label": "Figure 6.23"
+  },
+  {
+    "ch": 6,
+    "page": 22,
+    "file": "images/ch6/img-024.jpg",
+    "width": 606,
+    "height": 495,
+    "caption": "",
+    "label": "Figure 6.24"
+  },
+  {
+    "ch": 6,
+    "page": 23,
+    "file": "images/ch6/img-025.jpg",
+    "width": 606,
+    "height": 450,
+    "caption": "",
+    "label": "Figure 6.25"
+  },
+  {
+    "ch": 6,
+    "page": 23,
+    "file": "images/ch6/img-026.jpg",
+    "width": 839,
+    "height": 499,
+    "caption": "",
+    "label": "Figure 6.26"
+  },
+  {
+    "ch": 6,
+    "page": 24,
+    "file": "images/ch6/img-027.jpg",
+    "width": 839,
+    "height": 371,
+    "caption": "",
+    "label": "Figure 6.27"
+  },
+  {
+    "ch": 6,
+    "page": 24,
+    "file": "images/ch6/img-028.jpg",
+    "width": 839,
+    "height": 338,
+    "caption": "",
+    "label": "Figure 6.28"
+  },
+  {
+    "ch": 6,
+    "page": 25,
+    "file": "images/ch6/img-029.jpg",
+    "width": 839,
+    "height": 356,
+    "caption": "",
+    "label": "Figure 6.29"
+  },
+  {
+    "ch": 6,
+    "page": 25,
+    "file": "images/ch6/img-030.jpg",
+    "width": 839,
+    "height": 216,
+    "caption": "",
+    "label": "Figure 6.30"
+  },
+  {
+    "ch": 6,
+    "page": 26,
+    "file": "images/ch6/img-031.jpg",
+    "width": 408,
+    "height": 414,
+    "caption": "",
+    "label": "Figure 6.31"
+  },
+  {
+    "ch": 6,
+    "page": 27,
+    "file": "images/ch6/img-032.jpg",
+    "width": 839,
+    "height": 285,
+    "caption": "",
+    "label": "Figure 6.32"
+  },
+  {
+    "ch": 6,
+    "page": 27,
+    "file": "images/ch6/img-033.jpg",
+    "width": 839,
+    "height": 640,
+    "caption": "",
+    "label": "Figure 6.33"
+  },
+  {
+    "ch": 6,
+    "page": 28,
+    "file": "images/ch6/img-034.jpg",
+    "width": 839,
+    "height": 609,
+    "caption": "",
+    "label": "Figure 6.34"
+  },
+  {
+    "ch": 6,
+    "page": 28,
+    "file": "images/ch6/img-035.jpg",
+    "width": 839,
+    "height": 394,
+    "caption": "",
+    "label": "Figure 6.35"
+  },
+  {
+    "ch": 6,
+    "page": 29,
+    "file": "images/ch6/img-036.jpg",
+    "width": 839,
+    "height": 282,
+    "caption": "",
+    "label": "Figure 6.36"
+  },
+  {
+    "ch": 6,
+    "page": 29,
+    "file": "images/ch6/img-037.jpg",
+    "width": 839,
+    "height": 520,
+    "caption": "",
+    "label": "Figure 6.37"
+  },
+  {
+    "ch": 6,
+    "page": 30,
+    "file": "images/ch6/img-038.jpg",
+    "width": 839,
+    "height": 494,
+    "caption": "",
+    "label": "Figure 6.38"
+  },
+  {
+    "ch": 6,
+    "page": 31,
+    "file": "images/ch6/img-039.jpg",
+    "width": 839,
+    "height": 500,
+    "caption": "",
+    "label": "Figure 6.39"
+  },
+  {
+    "ch": 6,
+    "page": 32,
+    "file": "images/ch6/img-040.jpg",
+    "width": 839,
+    "height": 517,
+    "caption": "",
+    "label": "Figure 6.40"
+  },
+  {
+    "ch": 6,
+    "page": 32,
+    "file": "images/ch6/img-041.jpg",
+    "width": 839,
+    "height": 287,
+    "caption": "",
+    "label": "Figure 6.41"
+  },
+  {
+    "ch": 6,
+    "page": 34,
+    "file": "images/ch6/img-042.jpg",
+    "width": 839,
+    "height": 386,
+    "caption": "",
+    "label": "Figure 6.42"
+  },
+  {
+    "ch": 6,
+    "page": 35,
+    "file": "images/ch6/img-043.jpg",
+    "width": 839,
+    "height": 389,
+    "caption": "",
+    "label": "Figure 6.43"
+  },
+  {
+    "ch": 6,
+    "page": 36,
+    "file": "images/ch6/img-044.jpg",
+    "width": 839,
+    "height": 421,
+    "caption": "",
+    "label": "Figure 6.44"
+  },
+  {
+    "ch": 6,
+    "page": 36,
+    "file": "images/ch6/img-045.jpg",
+    "width": 839,
+    "height": 283,
+    "caption": "",
+    "label": "Figure 6.45"
+  },
+  {
+    "ch": 6,
+    "page": 37,
+    "file": "images/ch6/img-046.jpg",
+    "width": 839,
+    "height": 286,
+    "caption": "",
+    "label": "Figure 6.46"
+  },
+  {
+    "ch": 6,
+    "page": 38,
+    "file": "images/ch6/img-047.jpg",
+    "width": 839,
+    "height": 336,
+    "caption": "",
+    "label": "Figure 6.47"
+  },
+  {
+    "ch": 6,
+    "page": 40,
+    "file": "images/ch6/img-048.jpg",
+    "width": 839,
+    "height": 269,
+    "caption": "",
+    "label": "Figure 6.48"
+  },
+  {
+    "ch": 7,
+    "page": 5,
+    "file": "images/ch7/img-001.jpg",
+    "width": 755,
+    "height": 739,
+    "caption": "",
+    "label": "Figure 7.1"
+  },
+  {
+    "ch": 7,
+    "page": 5,
+    "file": "images/ch7/img-002.jpg",
+    "width": 408,
+    "height": 397,
+    "caption": "",
+    "label": "Figure 7.2"
+  },
+  {
+    "ch": 7,
+    "page": 6,
+    "file": "images/ch7/img-003.jpg",
+    "width": 408,
+    "height": 405,
+    "caption": "",
+    "label": "Figure 7.3"
+  },
+  {
+    "ch": 7,
+    "page": 6,
+    "file": "images/ch7/img-004.jpg",
+    "width": 408,
+    "height": 401,
+    "caption": "",
+    "label": "Figure 7.4"
+  },
+  {
+    "ch": 7,
+    "page": 6,
+    "file": "images/ch7/img-005.jpg",
+    "width": 408,
+    "height": 397,
+    "caption": "",
+    "label": "Figure 7.5"
+  },
+  {
+    "ch": 7,
+    "page": 7,
+    "file": "images/ch7/img-006.jpg",
+    "width": 408,
+    "height": 396,
+    "caption": "",
+    "label": "Figure 7.6"
+  },
+  {
+    "ch": 7,
+    "page": 7,
+    "file": "images/ch7/img-007.jpg",
+    "width": 408,
+    "height": 402,
+    "caption": "",
+    "label": "Figure 7.7"
+  },
+  {
+    "ch": 7,
+    "page": 8,
+    "file": "images/ch7/img-008.jpg",
+    "width": 408,
+    "height": 400,
+    "caption": "",
+    "label": "Figure 7.8"
+  },
+  {
+    "ch": 7,
+    "page": 9,
+    "file": "images/ch7/img-009.jpg",
+    "width": 408,
+    "height": 394,
+    "caption": "",
+    "label": "Figure 7.9"
+  },
+  {
+    "ch": 8,
+    "page": 2,
+    "file": "images/ch8/img-001.jpg",
+    "width": 300,
+    "height": 225,
+    "caption": "",
+    "label": "Figure 8.1"
+  },
+  {
+    "ch": 8,
+    "page": 2,
+    "file": "images/ch8/img-002.jpg",
+    "width": 151,
+    "height": 450,
+    "caption": "",
+    "label": "Figure 8.2"
+  },
+  {
+    "ch": 8,
+    "page": 2,
+    "file": "images/ch8/img-003.jpg",
+    "width": 300,
+    "height": 226,
+    "caption": "",
+    "label": "Figure 8.3"
+  },
+  {
+    "ch": 8,
+    "page": 2,
+    "file": "images/ch8/img-004.jpg",
+    "width": 268,
+    "height": 251,
+    "caption": "",
+    "label": "Figure 8.4"
+  },
+  {
+    "ch": 8,
+    "page": 3,
+    "file": "images/ch8/img-005.jpg",
+    "width": 839,
+    "height": 339,
+    "caption": "",
+    "label": "Figure 8.5"
+  },
+  {
+    "ch": 8,
+    "page": 4,
+    "file": "images/ch8/img-006.jpg",
+    "width": 839,
+    "height": 225,
+    "caption": "",
+    "label": "Figure 8.6"
+  },
+  {
+    "ch": 8,
+    "page": 5,
+    "file": "images/ch8/img-007.jpg",
+    "width": 839,
+    "height": 323,
+    "caption": "",
+    "label": "Figure 8.7"
+  },
+  {
+    "ch": 9,
+    "page": 3,
+    "file": "images/ch9/img-001.jpg",
+    "width": 839,
+    "height": 330,
+    "caption": "",
+    "label": "Figure 9.1"
+  },
+  {
+    "ch": 9,
+    "page": 4,
+    "file": "images/ch9/img-002.jpg",
+    "width": 627,
+    "height": 835,
+    "caption": "",
+    "label": "Figure 9.2"
+  },
+  {
+    "ch": 9,
+    "page": 5,
+    "file": "images/ch9/img-003.jpg",
+    "width": 839,
+    "height": 685,
+    "caption": "",
+    "label": "Figure 9.3"
+  },
+  {
+    "ch": 9,
+    "page": 6,
+    "file": "images/ch9/img-004.jpg",
+    "width": 839,
+    "height": 511,
+    "caption": "",
+    "label": "Figure 9.4"
+  },
+  {
+    "ch": 9,
+    "page": 6,
+    "file": "images/ch9/img-005.jpg",
+    "width": 627,
+    "height": 418,
+    "caption": "",
+    "label": "Figure 9.5"
+  },
+  {
+    "ch": 9,
+    "page": 7,
+    "file": "images/ch9/img-006.jpg",
+    "width": 627,
+    "height": 437,
+    "caption": "",
+    "label": "Figure 9.6"
+  },
+  {
+    "ch": 9,
+    "page": 7,
+    "file": "images/ch9/img-007.jpg",
+    "width": 627,
+    "height": 383,
+    "caption": "",
+    "label": "Figure 9.7"
+  },
+  {
+    "ch": 9,
+    "page": 8,
+    "file": "images/ch9/img-008.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 9.8"
+  },
+  {
+    "ch": 9,
+    "page": 8,
+    "file": "images/ch9/img-009.jpg",
+    "width": 839,
+    "height": 456,
+    "caption": "",
+    "label": "Figure 9.9"
+  },
+  {
+    "ch": 9,
+    "page": 9,
+    "file": "images/ch9/img-010.jpg",
+    "width": 470,
+    "height": 705,
+    "caption": "",
+    "label": "Figure 9.10"
+  },
+  {
+    "ch": 9,
+    "page": 10,
+    "file": "images/ch9/img-011.jpg",
+    "width": 839,
+    "height": 572,
+    "caption": "",
+    "label": "Figure 9.11"
+  },
+  {
+    "ch": 9,
+    "page": 11,
+    "file": "images/ch9/img-012.jpg",
+    "width": 839,
+    "height": 667,
+    "caption": "",
+    "label": "Figure 9.12"
+  },
+  {
+    "ch": 9,
+    "page": 12,
+    "file": "images/ch9/img-013.jpg",
+    "width": 839,
+    "height": 438,
+    "caption": "",
+    "label": "Figure 9.13"
+  },
+  {
+    "ch": 9,
+    "page": 12,
+    "file": "images/ch9/img-014.jpg",
+    "width": 408,
+    "height": 514,
+    "caption": "",
+    "label": "Figure 9.14"
+  },
+  {
+    "ch": 9,
+    "page": 14,
+    "file": "images/ch9/img-015.jpg",
+    "width": 839,
+    "height": 432,
+    "caption": "",
+    "label": "Figure 9.15"
+  },
+  {
+    "ch": 9,
+    "page": 14,
+    "file": "images/ch9/img-016.jpg",
+    "width": 839,
+    "height": 559,
+    "caption": "",
+    "label": "Figure 9.16"
+  },
+  {
+    "ch": 9,
+    "page": 15,
+    "file": "images/ch9/img-017.jpg",
+    "width": 408,
+    "height": 468,
+    "caption": "",
+    "label": "Figure 9.17"
+  },
+  {
+    "ch": 9,
+    "page": 15,
+    "file": "images/ch9/img-018.jpg",
+    "width": 627,
+    "height": 597,
+    "caption": "",
+    "label": "Figure 9.18"
+  },
+  {
+    "ch": 9,
+    "page": 16,
+    "file": "images/ch9/img-019.jpg",
+    "width": 408,
+    "height": 383,
+    "caption": "",
+    "label": "Figure 9.19"
+  },
+  {
+    "ch": 9,
+    "page": 16,
+    "file": "images/ch9/img-020.jpg",
+    "width": 839,
+    "height": 274,
+    "caption": "",
+    "label": "Figure 9.20"
+  },
+  {
+    "ch": 9,
+    "page": 17,
+    "file": "images/ch9/img-021.jpg",
+    "width": 839,
+    "height": 382,
+    "caption": "",
+    "label": "Figure 9.21"
+  },
+  {
+    "ch": 9,
+    "page": 17,
+    "file": "images/ch9/img-022.jpg",
+    "width": 408,
+    "height": 306,
+    "caption": "",
+    "label": "Figure 9.22"
+  },
+  {
+    "ch": 9,
+    "page": 17,
+    "file": "images/ch9/img-023.jpg",
+    "width": 408,
+    "height": 306,
+    "caption": "",
+    "label": "Figure 9.23"
+  },
+  {
+    "ch": 9,
+    "page": 18,
+    "file": "images/ch9/img-024.jpg",
+    "width": 408,
+    "height": 306,
+    "caption": "",
+    "label": "Figure 9.24"
+  },
+  {
+    "ch": 9,
+    "page": 18,
+    "file": "images/ch9/img-025.jpg",
+    "width": 408,
+    "height": 531,
+    "caption": "",
+    "label": "Figure 9.25"
+  },
+  {
+    "ch": 9,
+    "page": 19,
+    "file": "images/ch9/img-026.jpg",
+    "width": 627,
+    "height": 414,
+    "caption": "",
+    "label": "Figure 9.26"
+  },
+  {
+    "ch": 9,
+    "page": 19,
+    "file": "images/ch9/img-027.jpg",
+    "width": 408,
+    "height": 558,
+    "caption": "",
+    "label": "Figure 9.27"
+  },
+  {
+    "ch": 9,
+    "page": 20,
+    "file": "images/ch9/img-028.jpg",
+    "width": 387,
+    "height": 409,
+    "caption": "",
+    "label": "Figure 9.28"
+  },
+  {
+    "ch": 9,
+    "page": 20,
+    "file": "images/ch9/img-029.jpg",
+    "width": 595,
+    "height": 396,
+    "caption": "",
+    "label": "Figure 9.29"
+  },
+  {
+    "ch": 9,
+    "page": 20,
+    "file": "images/ch9/img-030.jpg",
+    "width": 595,
+    "height": 396,
+    "caption": "",
+    "label": "Figure 9.30"
+  },
+  {
+    "ch": 9,
+    "page": 21,
+    "file": "images/ch9/img-031.jpg",
+    "width": 697,
+    "height": 288,
+    "caption": "",
+    "label": "Figure 9.31"
+  },
+  {
+    "ch": 9,
+    "page": 21,
+    "file": "images/ch9/img-032.jpg",
+    "width": 696,
+    "height": 466,
+    "caption": "",
+    "label": "Figure 9.32"
+  },
+  {
+    "ch": 9,
+    "page": 21,
+    "file": "images/ch9/img-033.jpg",
+    "width": 697,
+    "height": 274,
+    "caption": "",
+    "label": "Figure 9.33"
+  },
+  {
+    "ch": 9,
+    "page": 22,
+    "file": "images/ch9/img-034.jpg",
+    "width": 839,
+    "height": 752,
+    "caption": "",
+    "label": "Figure 9.34"
+  },
+  {
+    "ch": 9,
+    "page": 23,
+    "file": "images/ch9/img-035.jpg",
+    "width": 839,
+    "height": 755,
+    "caption": "",
+    "label": "Figure 9.35"
+  },
+  {
+    "ch": 9,
+    "page": 24,
+    "file": "images/ch9/img-036.jpg",
+    "width": 839,
+    "height": 279,
+    "caption": "",
+    "label": "Figure 9.36"
+  },
+  {
+    "ch": 9,
+    "page": 24,
+    "file": "images/ch9/img-037.jpg",
+    "width": 840,
+    "height": 534,
+    "caption": "",
+    "label": "Figure 9.37"
+  },
+  {
+    "ch": 9,
+    "page": 25,
+    "file": "images/ch9/img-038.jpg",
+    "width": 839,
+    "height": 458,
+    "caption": "",
+    "label": "Figure 9.38"
+  },
+  {
+    "ch": 9,
+    "page": 26,
+    "file": "images/ch9/img-039.jpg",
+    "width": 839,
+    "height": 695,
+    "caption": "",
+    "label": "Figure 9.39"
+  },
+  {
+    "ch": 9,
+    "page": 27,
+    "file": "images/ch9/img-040.jpg",
+    "width": 839,
+    "height": 558,
+    "caption": "",
+    "label": "Figure 9.40"
+  },
+  {
+    "ch": 9,
+    "page": 28,
+    "file": "images/ch9/img-041.jpg",
+    "width": 839,
+    "height": 562,
+    "caption": "",
+    "label": "Figure 9.41"
+  },
+  {
+    "ch": 9,
+    "page": 28,
+    "file": "images/ch9/img-042.jpg",
+    "width": 839,
+    "height": 364,
+    "caption": "",
+    "label": "Figure 9.42"
+  },
+  {
+    "ch": 9,
+    "page": 29,
+    "file": "images/ch9/img-043.jpg",
+    "width": 839,
+    "height": 413,
+    "caption": "",
+    "label": "Figure 9.43"
+  },
+  {
+    "ch": 9,
+    "page": 29,
+    "file": "images/ch9/img-044.jpg",
+    "width": 626,
+    "height": 432,
+    "caption": "",
+    "label": "Figure 9.44"
+  },
+  {
+    "ch": 9,
+    "page": 30,
+    "file": "images/ch9/img-045.jpg",
+    "width": 408,
+    "height": 384,
+    "caption": "",
+    "label": "Figure 9.45"
+  },
+  {
+    "ch": 9,
+    "page": 31,
+    "file": "images/ch9/img-046.jpg",
+    "width": 839,
+    "height": 802,
+    "caption": "",
+    "label": "Figure 9.46"
+  },
+  {
+    "ch": 9,
+    "page": 32,
+    "file": "images/ch9/img-047.jpg",
+    "width": 408,
+    "height": 550,
+    "caption": "",
+    "label": "Figure 9.47"
+  },
+  {
+    "ch": 9,
+    "page": 32,
+    "file": "images/ch9/img-048.jpg",
+    "width": 714,
+    "height": 481,
+    "caption": "",
+    "label": "Figure 9.48"
+  },
+  {
+    "ch": 9,
+    "page": 33,
+    "file": "images/ch9/img-049.jpg",
+    "width": 672,
+    "height": 706,
+    "caption": "",
+    "label": "Figure 9.49"
+  },
+  {
+    "ch": 9,
+    "page": 33,
+    "file": "images/ch9/img-050.jpg",
+    "width": 408,
+    "height": 343,
+    "caption": "",
+    "label": "Figure 9.50"
+  },
+  {
+    "ch": 9,
+    "page": 34,
+    "file": "images/ch9/img-051.jpg",
+    "width": 839,
+    "height": 466,
+    "caption": "",
+    "label": "Figure 9.51"
+  },
+  {
+    "ch": 10,
+    "page": 4,
+    "file": "images/ch10/img-001.jpg",
+    "width": 408,
+    "height": 358,
+    "caption": "",
+    "label": "Figure 10.1"
+  },
+  {
+    "ch": 10,
+    "page": 4,
+    "file": "images/ch10/img-002.jpg",
+    "width": 839,
+    "height": 429,
+    "caption": "",
+    "label": "Figure 10.2"
+  },
+  {
+    "ch": 11,
+    "page": 2,
+    "file": "images/ch11/img-001.jpg",
+    "width": 408,
+    "height": 332,
+    "caption": "",
+    "label": "Figure 11.1"
+  },
+  {
+    "ch": 11,
+    "page": 3,
+    "file": "images/ch11/img-002.jpg",
+    "width": 839,
+    "height": 258,
+    "caption": "",
+    "label": "Figure 11.2"
+  },
+  {
+    "ch": 11,
+    "page": 5,
+    "file": "images/ch11/img-003.jpg",
+    "width": 408,
+    "height": 396,
+    "caption": "",
+    "label": "Figure 11.3"
+  },
+  {
+    "ch": 11,
+    "page": 6,
+    "file": "images/ch11/img-004.jpg",
+    "width": 839,
+    "height": 272,
+    "caption": "",
+    "label": "Figure 11.4"
+  },
+  {
+    "ch": 11,
+    "page": 6,
+    "file": "images/ch11/img-005.jpg",
+    "width": 408,
+    "height": 409,
+    "caption": "",
+    "label": "Figure 11.5"
+  },
+  {
+    "ch": 11,
+    "page": 7,
+    "file": "images/ch11/img-006.jpg",
+    "width": 839,
+    "height": 331,
+    "caption": "",
+    "label": "Figure 11.6"
+  },
+  {
+    "ch": 11,
+    "page": 8,
+    "file": "images/ch11/img-007.jpg",
+    "width": 408,
+    "height": 388,
+    "caption": "",
+    "label": "Figure 11.7"
+  },
+  {
+    "ch": 11,
+    "page": 8,
+    "file": "images/ch11/img-008.jpg",
+    "width": 839,
+    "height": 543,
+    "caption": "",
+    "label": "Figure 11.8"
+  },
+  {
+    "ch": 12,
+    "page": 3,
+    "file": "images/ch12/img-001.jpg",
+    "width": 408,
+    "height": 341,
+    "caption": "",
+    "label": "Figure 12.1"
+  },
+  {
+    "ch": 12,
+    "page": 4,
+    "file": "images/ch12/img-002.jpg",
+    "width": 839,
+    "height": 333,
+    "caption": "",
+    "label": "Figure 12.2"
+  },
+  {
+    "ch": 12,
+    "page": 4,
+    "file": "images/ch12/img-003.jpg",
+    "width": 839,
+    "height": 326,
+    "caption": "",
+    "label": "Figure 12.3"
+  },
+  {
+    "ch": 12,
+    "page": 5,
+    "file": "images/ch12/img-004.jpg",
+    "width": 408,
+    "height": 362,
+    "caption": "",
+    "label": "Figure 12.4"
+  },
+  {
+    "ch": 12,
+    "page": 6,
+    "file": "images/ch12/img-005.jpg",
+    "width": 839,
+    "height": 255,
+    "caption": "",
+    "label": "Figure 12.5"
+  },
+  {
+    "ch": 12,
+    "page": 7,
+    "file": "images/ch12/img-006.jpg",
+    "width": 839,
+    "height": 581,
+    "caption": "",
+    "label": "Figure 12.6"
+  },
+  {
+    "ch": 12,
+    "page": 9,
+    "file": "images/ch12/img-007.jpg",
+    "width": 839,
+    "height": 633,
+    "caption": "",
+    "label": "Figure 12.7"
+  },
+  {
+    "ch": 13,
+    "page": 2,
+    "file": "images/ch13/img-001.jpg",
+    "width": 839,
+    "height": 453,
+    "caption": "",
+    "label": "Figure 13.1"
+  },
+  {
+    "ch": 14,
+    "page": 2,
+    "file": "images/ch14/img-001.jpg",
+    "width": 839,
+    "height": 813,
+    "caption": "",
+    "label": "Figure 14.1"
+  },
+  {
+    "ch": 14,
+    "page": 2,
+    "file": "images/ch14/img-002.jpg",
+    "width": 839,
+    "height": 280,
+    "caption": "",
+    "label": "Figure 14.2"
+  },
+  {
+    "ch": 14,
+    "page": 6,
+    "file": "images/ch14/img-003.jpg",
+    "width": 839,
+    "height": 755,
+    "caption": "",
+    "label": "Figure 14.3"
+  },
+  {
+    "ch": 14,
+    "page": 7,
+    "file": "images/ch14/img-004.jpg",
+    "width": 627,
+    "height": 470,
+    "caption": "",
+    "label": "Figure 14.4"
+  },
+  {
+    "ch": 14,
+    "page": 7,
+    "file": "images/ch14/img-005.jpg",
+    "width": 839,
+    "height": 313,
+    "caption": "",
+    "label": "Figure 14.5"
+  },
+  {
+    "ch": 15,
+    "page": 5,
+    "file": "images/ch15/img-001.jpg",
+    "width": 822,
+    "height": 685,
+    "caption": "",
+    "label": "Figure 15.1"
+  },
+  {
+    "ch": 15,
+    "page": 7,
+    "file": "images/ch15/img-002.jpg",
+    "width": 756,
+    "height": 471,
+    "caption": "",
+    "label": "Figure 15.2"
+  },
+  {
+    "ch": 15,
+    "page": 7,
+    "file": "images/ch15/img-003.jpg",
+    "width": 755,
+    "height": 498,
+    "caption": "",
+    "label": "Figure 15.3"
+  },
+  {
+    "ch": 15,
+    "page": 8,
+    "file": "images/ch15/img-004.jpg",
+    "width": 839,
+    "height": 1164,
+    "caption": "",
+    "label": "Figure 15.4"
+  },
+  {
+    "ch": 16,
+    "page": 2,
+    "file": "images/ch16/img-001.jpg",
+    "width": 839,
+    "height": 893,
+    "caption": "",
+    "label": "Figure 16.1"
+  },
+  {
+    "ch": 16,
+    "page": 4,
+    "file": "images/ch16/img-002.jpg",
+    "width": 839,
+    "height": 370,
+    "caption": "",
+    "label": "Figure 16.2"
+  },
+  {
+    "ch": 16,
+    "page": 6,
+    "file": "images/ch16/img-003.jpg",
+    "width": 839,
+    "height": 433,
+    "caption": "",
+    "label": "Figure 16.3"
+  },
+  {
+    "ch": 16,
+    "page": 7,
+    "file": "images/ch16/img-004.jpg",
+    "width": 839,
+    "height": 328,
+    "caption": "",
+    "label": "Figure 16.4"
+  },
+  {
+    "ch": 16,
+    "page": 7,
+    "file": "images/ch16/img-005.jpg",
+    "width": 839,
+    "height": 648,
+    "caption": "",
+    "label": "Figure 16.5"
+  },
+  {
+    "ch": 17,
+    "page": 2,
+    "file": "images/ch17/img-001.jpg",
+    "width": 408,
+    "height": 402,
+    "caption": "",
+    "label": "Figure 17.1"
+  },
+  {
+    "ch": 17,
+    "page": 3,
+    "file": "images/ch17/img-002.jpg",
+    "width": 408,
+    "height": 334,
+    "caption": "",
+    "label": "Figure 17.2"
+  },
+  {
+    "ch": 17,
+    "page": 3,
+    "file": "images/ch17/img-003.jpg",
+    "width": 408,
+    "height": 385,
+    "caption": "",
+    "label": "Figure 17.3"
+  },
+  {
+    "ch": 17,
+    "page": 4,
+    "file": "images/ch17/img-004.jpg",
+    "width": 839,
+    "height": 496,
+    "caption": "",
+    "label": "Figure 17.4"
+  },
+  {
+    "ch": 17,
+    "page": 4,
+    "file": "images/ch17/img-005.jpg",
+    "width": 802,
+    "height": 295,
+    "caption": "",
+    "label": "Figure 17.5"
+  },
+  {
+    "ch": 17,
+    "page": 5,
+    "file": "images/ch17/img-006.jpg",
+    "width": 408,
+    "height": 306,
+    "caption": "",
+    "label": "Figure 17.6"
+  },
+  {
+    "ch": 17,
+    "page": 5,
+    "file": "images/ch17/img-007.jpg",
+    "width": 408,
+    "height": 315,
+    "caption": "",
+    "label": "Figure 17.7"
+  },
+  {
+    "ch": 17,
+    "page": 5,
+    "file": "images/ch17/img-008.jpg",
+    "width": 408,
+    "height": 411,
+    "caption": "",
+    "label": "Figure 17.8"
+  },
+  {
+    "ch": 18,
+    "page": 3,
+    "file": "images/ch18/img-001.jpg",
+    "width": 839,
+    "height": 946,
+    "caption": "",
+    "label": "Figure 18.1"
+  },
+  {
+    "ch": 18,
+    "page": 4,
+    "file": "images/ch18/img-002.jpg",
+    "width": 839,
+    "height": 947,
+    "caption": "",
+    "label": "Figure 18.2"
+  },
+  {
+    "ch": 19,
+    "page": 11,
+    "file": "images/ch19/img-001.jpg",
+    "width": 839,
+    "height": 926,
+    "caption": "",
+    "label": "Figure 19.1"
+  },
+  {
+    "ch": 19,
+    "page": 12,
+    "file": "images/ch19/img-002.jpg",
+    "width": 839,
+    "height": 408,
+    "caption": "",
+    "label": "Figure 19.2"
+  },
+  {
+    "ch": 19,
+    "page": 12,
+    "file": "images/ch19/img-003.jpg",
+    "width": 573,
+    "height": 649,
+    "caption": "",
+    "label": "Figure 19.3"
+  },
+  {
+    "ch": 19,
+    "page": 13,
+    "file": "images/ch19/img-004.jpg",
+    "width": 839,
+    "height": 821,
+    "caption": "",
+    "label": "Figure 19.4"
+  },
+  {
+    "ch": 19,
+    "page": 15,
+    "file": "images/ch19/img-005.jpg",
+    "width": 839,
+    "height": 519,
+    "caption": "",
+    "label": "Figure 19.5"
+  },
+  {
+    "ch": 19,
+    "page": 20,
+    "file": "images/ch19/img-006.jpg",
+    "width": 839,
+    "height": 270,
+    "caption": "",
+    "label": "Figure 19.6"
+  },
+  {
+    "ch": 19,
+    "page": 20,
+    "file": "images/ch19/img-007.jpg",
+    "width": 839,
+    "height": 366,
+    "caption": "",
+    "label": "Figure 19.7"
+  },
+  {
+    "ch": 19,
+    "page": 21,
+    "file": "images/ch19/img-008.jpg",
+    "width": 839,
+    "height": 461,
+    "caption": "",
+    "label": "Figure 19.8"
+  },
+  {
+    "ch": 19,
+    "page": 25,
+    "file": "images/ch19/img-009.jpg",
+    "width": 839,
+    "height": 219,
+    "caption": "",
+    "label": "Figure 19.9"
+  },
+  {
+    "ch": 19,
+    "page": 31,
+    "file": "images/ch19/img-010.jpg",
+    "width": 839,
+    "height": 484,
+    "caption": "",
+    "label": "Figure 19.10"
+  },
+  {
+    "ch": 20,
+    "page": 3,
+    "file": "images/ch20/img-001.jpg",
+    "width": 627,
+    "height": 433,
+    "caption": "",
+    "label": "Figure 20.1"
+  },
+  {
+    "ch": 20,
+    "page": 4,
+    "file": "images/ch20/img-002.jpg",
+    "width": 839,
+    "height": 383,
+    "caption": "",
+    "label": "Figure 20.2"
+  },
+  {
+    "ch": 20,
+    "page": 6,
+    "file": "images/ch20/img-003.jpg",
+    "width": 408,
+    "height": 535,
+    "caption": "",
+    "label": "Figure 20.3"
+  },
+  {
+    "ch": 20,
+    "page": 6,
+    "file": "images/ch20/img-004.jpg",
+    "width": 839,
+    "height": 335,
+    "caption": "",
+    "label": "Figure 20.4"
+  },
+  {
+    "ch": 21,
+    "page": 3,
+    "file": "images/ch21/img-001.jpg",
+    "width": 342,
+    "height": 288,
+    "caption": "",
+    "label": "Figure 21.1"
+  },
+  {
+    "ch": 21,
+    "page": 4,
+    "file": "images/ch21/img-002.jpg",
+    "width": 272,
+    "height": 280,
+    "caption": "",
+    "label": "Figure 21.2"
+  },
+  {
+    "ch": 21,
+    "page": 4,
+    "file": "images/ch21/img-003.jpg",
+    "width": 409,
+    "height": 359,
+    "caption": "",
+    "label": "Figure 21.3"
+  },
+  {
+    "ch": 22,
+    "page": 2,
+    "file": "images/ch22/img-001.jpg",
+    "width": 839,
+    "height": 451,
+    "caption": "",
+    "label": "Figure 22.1"
+  },
+  {
+    "ch": 22,
+    "page": 3,
+    "file": "images/ch22/img-002.jpg",
+    "width": 839,
+    "height": 433,
+    "caption": "",
+    "label": "Figure 22.2"
+  },
+  {
+    "ch": 22,
+    "page": 3,
+    "file": "images/ch22/img-003.jpg",
+    "width": 839,
+    "height": 452,
+    "caption": "",
+    "label": "Figure 22.3"
+  },
+  {
+    "ch": 22,
+    "page": 4,
+    "file": "images/ch22/img-004.jpg",
+    "width": 408,
+    "height": 326,
+    "caption": "",
+    "label": "Figure 22.4"
+  },
+  {
+    "ch": 22,
+    "page": 5,
+    "file": "images/ch22/img-005.jpg",
+    "width": 839,
+    "height": 283,
+    "caption": "",
+    "label": "Figure 22.5"
+  },
+  {
+    "ch": 22,
+    "page": 6,
+    "file": "images/ch22/img-006.jpg",
+    "width": 408,
+    "height": 476,
+    "caption": "",
+    "label": "Figure 22.6"
+  },
+  {
+    "ch": 22,
+    "page": 7,
+    "file": "images/ch22/img-007.jpg",
+    "width": 839,
+    "height": 457,
+    "caption": "",
+    "label": "Figure 22.7"
+  },
+  {
+    "ch": 22,
+    "page": 8,
+    "file": "images/ch22/img-008.jpg",
+    "width": 408,
+    "height": 557,
+    "caption": "",
+    "label": "Figure 22.8"
+  },
+  {
+    "ch": 23,
+    "page": 2,
+    "file": "images/ch23/img-001.jpg",
+    "width": 408,
+    "height": 471,
+    "caption": "",
+    "label": "Figure 23.1"
+  },
+  {
+    "ch": 23,
+    "page": 2,
+    "file": "images/ch23/img-002.jpg",
+    "width": 408,
+    "height": 601,
+    "caption": "",
+    "label": "Figure 23.2"
+  },
+  {
+    "ch": 23,
+    "page": 3,
+    "file": "images/ch23/img-003.jpg",
+    "width": 427,
+    "height": 359,
+    "caption": "",
+    "label": "Figure 23.3"
+  },
+  {
+    "ch": 23,
+    "page": 3,
+    "file": "images/ch23/img-004.jpg",
+    "width": 336,
+    "height": 132,
+    "caption": "",
+    "label": "Figure 23.4"
+  },
+  {
+    "ch": 23,
+    "page": 3,
+    "file": "images/ch23/img-005.jpg",
+    "width": 446,
+    "height": 348,
+    "caption": "",
+    "label": "Figure 23.5"
+  },
+  {
+    "ch": 23,
+    "page": 3,
+    "file": "images/ch23/img-006.jpg",
+    "width": 417,
+    "height": 359,
+    "caption": "",
+    "label": "Figure 23.6"
+  },
+  {
+    "ch": 23,
+    "page": 4,
+    "file": "images/ch23/img-007.jpg",
+    "width": 839,
+    "height": 674,
+    "caption": "",
+    "label": "Figure 23.7"
+  },
+  {
+    "ch": 23,
+    "page": 6,
+    "file": "images/ch23/img-008.jpg",
+    "width": 839,
+    "height": 839,
+    "caption": "",
+    "label": "Figure 23.8"
+  },
+  {
+    "ch": 23,
+    "page": 7,
+    "file": "images/ch23/img-009.jpg",
+    "width": 839,
+    "height": 429,
+    "caption": "",
+    "label": "Figure 23.9"
+  },
+  {
+    "ch": 23,
+    "page": 8,
+    "file": "images/ch23/img-010.jpg",
+    "width": 408,
+    "height": 287,
+    "caption": "",
+    "label": "Figure 23.10"
+  },
+  {
+    "ch": 23,
+    "page": 9,
+    "file": "images/ch23/img-011.jpg",
+    "width": 415,
+    "height": 292,
+    "caption": "",
+    "label": "Figure 23.11"
+  },
+  {
+    "ch": 23,
+    "page": 9,
+    "file": "images/ch23/img-012.jpg",
+    "width": 419,
+    "height": 292,
+    "caption": "",
+    "label": "Figure 23.12"
+  },
+  {
+    "ch": 23,
+    "page": 9,
+    "file": "images/ch23/img-013.jpg",
+    "width": 415,
+    "height": 317,
+    "caption": "",
+    "label": "Figure 23.13"
+  },
+  {
+    "ch": 23,
+    "page": 9,
+    "file": "images/ch23/img-014.jpg",
+    "width": 420,
+    "height": 308,
+    "caption": "",
+    "label": "Figure 23.14"
+  },
+  {
+    "ch": 23,
+    "page": 10,
+    "file": "images/ch23/img-015.jpg",
+    "width": 335,
+    "height": 339,
+    "caption": "",
+    "label": "Figure 23.15"
+  },
+  {
+    "ch": 23,
+    "page": 11,
+    "file": "images/ch23/img-016.jpg",
+    "width": 839,
+    "height": 426,
+    "caption": "",
+    "label": "Figure 23.16"
+  },
+  {
+    "ch": 23,
+    "page": 13,
+    "file": "images/ch23/img-017.jpg",
+    "width": 839,
+    "height": 471,
+    "caption": "",
+    "label": "Figure 23.17"
+  },
+  {
+    "ch": 24,
+    "page": 3,
+    "file": "images/ch24/img-001.jpg",
+    "width": 356,
+    "height": 381,
+    "caption": "",
+    "label": "Figure 24.1"
+  },
+  {
+    "ch": 27,
+    "page": 3,
+    "file": "images/ch27/img-001.jpg",
+    "width": 408,
+    "height": 430,
+    "caption": "",
+    "label": "Figure 27.1"
+  },
+  {
+    "ch": 27,
+    "page": 4,
+    "file": "images/ch27/img-002.jpg",
+    "width": 839,
+    "height": 366,
+    "caption": "",
+    "label": "Figure 27.2"
+  },
+  {
+    "ch": 27,
+    "page": 5,
+    "file": "images/ch27/img-003.jpg",
+    "width": 408,
+    "height": 378,
+    "caption": "",
+    "label": "Figure 27.3"
+  },
+  {
+    "ch": 27,
+    "page": 5,
+    "file": "images/ch27/img-004.jpg",
+    "width": 408,
+    "height": 399,
+    "caption": "",
+    "label": "Figure 27.4"
+  },
+  {
+    "ch": 27,
+    "page": 6,
+    "file": "images/ch27/img-005.jpg",
+    "width": 408,
+    "height": 707,
+    "caption": "",
+    "label": "Figure 27.5"
+  },
+  {
+    "ch": 27,
+    "page": 7,
+    "file": "images/ch27/img-006.jpg",
+    "width": 408,
+    "height": 695,
+    "caption": "",
+    "label": "Figure 27.6"
+  },
+  {
+    "ch": 27,
+    "page": 12,
+    "file": "images/ch27/img-007.jpg",
+    "width": 408,
+    "height": 631,
+    "caption": "",
+    "label": "Figure 27.7"
+  },
+  {
+    "ch": 29,
+    "page": 3,
+    "file": "images/ch29/img-001.jpg",
+    "width": 408,
+    "height": 462,
+    "caption": "",
+    "label": "Figure 29.1"
+  },
+  {
+    "ch": 29,
+    "page": 4,
+    "file": "images/ch29/img-002.jpg",
+    "width": 408,
+    "height": 482,
+    "caption": "",
+    "label": "Figure 29.2"
+  },
+  {
+    "ch": 30,
+    "page": 7,
+    "file": "images/ch30/img-001.jpg",
+    "width": 839,
+    "height": 267,
+    "caption": "",
+    "label": "Figure 30.1"
+  },
+  {
+    "ch": 30,
+    "page": 7,
+    "file": "images/ch30/img-002.jpg",
+    "width": 768,
+    "height": 228,
+    "caption": "",
+    "label": "Figure 30.2"
+  },
+  {
+    "ch": 30,
+    "page": 7,
+    "file": "images/ch30/img-003.jpg",
+    "width": 768,
+    "height": 230,
+    "caption": "",
+    "label": "Figure 30.3"
+  },
+  {
+    "ch": 30,
+    "page": 8,
+    "file": "images/ch30/img-004.jpg",
+    "width": 839,
+    "height": 375,
+    "caption": "",
+    "label": "Figure 30.4"
+  },
+  {
+    "ch": 30,
+    "page": 8,
+    "file": "images/ch30/img-005.jpg",
+    "width": 839,
+    "height": 457,
+    "caption": "",
+    "label": "Figure 30.5"
+  },
+  {
+    "ch": 30,
+    "page": 9,
+    "file": "images/ch30/img-006.jpg",
+    "width": 839,
+    "height": 430,
+    "caption": "",
+    "label": "Figure 30.6"
+  },
+  {
+    "ch": 30,
+    "page": 9,
+    "file": "images/ch30/img-007.jpg",
+    "width": 839,
+    "height": 250,
+    "caption": "",
+    "label": "Figure 30.7"
+  },
+  {
+    "ch": 30,
+    "page": 10,
+    "file": "images/ch30/img-008.jpg",
+    "width": 839,
+    "height": 518,
+    "caption": "",
+    "label": "Figure 30.8"
+  },
+  {
+    "ch": 30,
+    "page": 10,
+    "file": "images/ch30/img-009.jpg",
+    "width": 839,
+    "height": 251,
+    "caption": "",
+    "label": "Figure 30.9"
+  },
+  {
+    "ch": 30,
+    "page": 11,
+    "file": "images/ch30/img-010.jpg",
+    "width": 839,
+    "height": 266,
+    "caption": "",
+    "label": "Figure 30.10"
+  },
+  {
+    "ch": 30,
+    "page": 12,
+    "file": "images/ch30/img-011.jpg",
+    "width": 839,
+    "height": 774,
+    "caption": "",
+    "label": "Figure 30.11"
+  },
+  {
+    "ch": 30,
+    "page": 13,
+    "file": "images/ch30/img-012.jpg",
+    "width": 839,
+    "height": 816,
+    "caption": "",
+    "label": "Figure 30.12"
+  },
+  {
+    "ch": 30,
+    "page": 14,
+    "file": "images/ch30/img-013.jpg",
+    "width": 839,
+    "height": 371,
+    "caption": "",
+    "label": "Figure 30.13"
+  },
+  {
+    "ch": 30,
+    "page": 14,
+    "file": "images/ch30/img-014.jpg",
+    "width": 704,
+    "height": 670,
+    "caption": "",
+    "label": "Figure 30.14"
+  },
+  {
+    "ch": 30,
+    "page": 15,
+    "file": "images/ch30/img-015.jpg",
+    "width": 840,
+    "height": 357,
+    "caption": "",
+    "label": "Figure 30.15"
+  },
+  {
+    "ch": 30,
+    "page": 15,
+    "file": "images/ch30/img-016.jpg",
+    "width": 493,
+    "height": 369,
+    "caption": "",
+    "label": "Figure 30.16"
+  },
+  {
+    "ch": 30,
+    "page": 16,
+    "file": "images/ch30/img-017.jpg",
+    "width": 839,
+    "height": 309,
+    "caption": "",
+    "label": "Figure 30.17"
+  },
+  {
+    "ch": 30,
+    "page": 16,
+    "file": "images/ch30/img-018.jpg",
+    "width": 839,
+    "height": 638,
+    "caption": "",
+    "label": "Figure 30.18"
+  },
+  {
+    "ch": 30,
+    "page": 18,
+    "file": "images/ch30/img-019.jpg",
+    "width": 764,
+    "height": 946,
+    "caption": "",
+    "label": "Figure 30.19"
+  },
+  {
+    "ch": 30,
+    "page": 19,
+    "file": "images/ch30/img-020.jpg",
+    "width": 839,
+    "height": 417,
+    "caption": "",
+    "label": "Figure 30.20"
+  },
+  {
+    "ch": 30,
+    "page": 19,
+    "file": "images/ch30/img-021.jpg",
+    "width": 756,
+    "height": 627,
+    "caption": "",
+    "label": "Figure 30.21"
+  },
+  {
+    "ch": 30,
+    "page": 20,
+    "file": "images/ch30/img-022.jpg",
+    "width": 408,
+    "height": 273,
+    "caption": "",
+    "label": "Figure 30.22"
+  }
+]

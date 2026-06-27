@@ -10,6 +10,7 @@ import os
 
 WEBSITE_DIR = "/Users/phanduc/Desktop/RHINOLOGY 2ND/frontal-sinus-surgery-website"
 DATA_FILE = os.path.join(WEBSITE_DIR, "data", "chapters.json")
+IMAGES_FILE = os.path.join(WEBSITE_DIR, "data", "images.json")
 
 def slugify(text):
     """Convert heading text to a URL-friendly anchor ID."""
@@ -144,6 +145,8 @@ def generate_page(ch, prev_num, next_num, section_label):
   
   <div class="chapter-content">
     {modified_content}
+    
+    {build_image_gallery(num)}
   </div>
   
   <div class="chapter-nav bottom-nav">
@@ -198,6 +201,43 @@ def get_section_label(num):
         if start <= num <= end:
             return label
     return "Section"
+
+# ---- Load images ----
+images_registry = []
+if os.path.exists(IMAGES_FILE):
+    with open(IMAGES_FILE, "r", encoding="utf-8") as f:
+        images_registry = json.load(f)
+    
+def build_image_gallery(ch_num):
+    """Build HTML for the image gallery of a chapter."""
+    chapter_images = [img for img in images_registry if img["ch"] == ch_num]
+    if not chapter_images:
+        return ""
+    
+    items_html = ""
+    for img in chapter_images:
+        label = img.get("label", f"Figure")
+        caption = img.get("caption", "")
+        filepath = img["file"]
+        w = img.get("width", 0)
+        h = img.get("height", 0)
+        
+        caption_html = f'<div class="fig-caption">{label}{": " + caption if caption else ""}</div>'
+        
+        items_html += f'''<div class="fig-item">
+    <a href="{filepath}" class="fig-link" data-label="{label}">
+      <img src="{filepath}" alt="{label}" loading="lazy" width="{w}" height="{h}">
+    </a>
+    {caption_html}
+  </div>'''
+    
+    gallery = f'''<div class="chapter-figures">
+  <h2 id="figures-illustrations">Figures &amp; Illustrations</h2>
+  <div class="fig-grid">
+    {items_html}
+  </div>
+</div>'''
+    return gallery
 
 def get_section_id(num):
     for (start, end), label in SECTION_MAP.items():
